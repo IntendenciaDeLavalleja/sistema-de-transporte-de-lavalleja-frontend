@@ -1,0 +1,187 @@
+{
+  "fingerprint": "8653176ff78f6c8f70d0e1703e719f4fee3bcbb460de6920973a8f481e9c5004",
+  "tile": {
+    "id": "-4_-3",
+    "position": [
+      -2000,
+      0,
+      -1500
+    ],
+    "bounds": [
+      -2000,
+      -1500,
+      -1500,
+      -1000
+    ],
+    "url": "models/minas/8653176ff78f/-4_-3.glb",
+    "lod_url": "models/minas/8653176ff78f/-4_-3.lod.glb",
+    "metadata_url": "metadata/minas/8653176ff78f/-4_-3.json",
+    "buildings": 4,
+    "lod": 0,
+    "triangles": 6974,
+    "bytes": 199792,
+    "draw_calls": 6
+  },
+  "buildings": [
+    {
+      "id": "overture_9be7a9a8-d524-435a-9119-a40cb1082265_0",
+      "geometry_source": "overture",
+      "source_height": null,
+      "source_levels": null,
+      "height_m": 3.3,
+      "ground_elevation_m": 114.65,
+      "height_source": "default_estimate",
+      "height_class": "estimated",
+      "confidence": 0.2,
+      "estimated": true,
+      "terrain_source": "ide_mdt_2017_2018_extrapolated",
+      "footprint": [
+        [
+          -1596.75,
+          -1404.94
+        ],
+        [
+          -1591.82,
+          -1404.77
+        ],
+        [
+          -1591.73,
+          -1407.34
+        ],
+        [
+          -1596.66,
+          -1407.53
+        ],
+        [
+          -1596.75,
+          -1404.94
+        ]
+      ],
+      "holes": [],
+      "centroid": [
+        -1594.244997692993,
+        1406.145045492798
+      ]
+    },
+    {
+      "id": "overture_d65ec0d6-1f76-42ec-9bdc-028f5649241a_0",
+      "geometry_source": "overture",
+      "source_height": null,
+      "source_levels": null,
+      "height_m": 3.3,
+      "ground_elevation_m": 114.65,
+      "height_source": "default_estimate",
+      "height_class": "estimated",
+      "confidence": 0.2,
+      "estimated": true,
+      "terrain_source": "ide_mdt_2017_2018_extrapolated",
+      "footprint": [
+        [
+          -1597.75,
+          -1407.96
+        ],
+        [
+          -1592.74,
+          -1407.96
+        ],
+        [
+          -1592.75,
+          -1410.45
+        ],
+        [
+          -1597.74,
+          -1410.46
+        ],
+        [
+          -1597.75,
+          -1407.96
+        ]
+      ],
+      "holes": [],
+      "centroid": [
+        -1595.2480507517466,
+        1409.2070253519341
+      ]
+    },
+    {
+      "id": "overture_7817232a-26c5-4e0c-abcb-a0dfd7f302fb_0",
+      "geometry_source": "overture",
+      "source_height": null,
+      "source_levels": null,
+      "height_m": 3.3,
+      "ground_elevation_m": 114.65,
+      "height_source": "default_estimate",
+      "height_class": "estimated",
+      "confidence": 0.2,
+      "estimated": true,
+      "terrain_source": "ide_mdt_2017_2018_extrapolated",
+      "footprint": [
+        [
+          -1546.49,
+          -1416.14
+        ],
+        [
+          -1540.33,
+          -1416.25
+        ],
+        [
+          -1540.6,
+          -1430.85
+        ],
+        [
+          -1546.77,
+          -1430.73
+        ],
+        [
+          -1546.49,
+          -1416.14
+        ]
+      ],
+      "holes": [],
+      "centroid": [
+        -1543.5474792462774,
+        1423.4935363307595
+      ]
+    },
+    {
+      "id": "overture_894dc13f-c5b9-44f9-ba76-0def9cb3ec84_0",
+      "geometry_source": "overture",
+      "source_height": null,
+      "source_levels": null,
+      "height_m": 3.3,
+      "ground_elevation_m": 113.98,
+      "height_source": "default_estimate",
+      "height_class": "estimated",
+      "confidence": 0.2,
+      "estimated": true,
+      "terrain_source": "ide_mdt_2017_2018_extrapolated",
+      "footprint": [
+        [
+          -1604.95,
+          -1497.38
+        ],
+        [
+          -1612.09,
+          -1497.06
+        ],
+        [
+          -1611.92,
+          -1493.63
+        ],
+        [
+          -1604.8,
+          -1493.95
+        ],
+        [
+          -1604.95,
+          -1497.38
+        ]
+      ],
+      "holes": [],
+      "centroid": [
+        -1608.4406488946406,
+        1495.50721636042
+      ]
+    }
+  ]
+}

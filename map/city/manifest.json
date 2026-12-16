@@ -1,0 +1,4229 @@
+{
+  "version": "1.0.0",
+  "fingerprint": "8653176ff78f6c8f70d0e1703e719f4fee3bcbb460de6920973a8f481e9c5004",
+  "generated_at": "2026-11-11T03:48:01.711851+00:00",
+  "area": "minas",
+  "coverage_complete": true,
+  "crs": "EPSG:5382",
+  "origin": {
+    "lon": -55.2377,
+    "lat": -34.3758,
+    "east": 662033.7468449682,
+    "north": 6194767.542418862,
+    "base_elevation_m": 120
+  },
+  "axis_convention": "X=east-originE; Y=elevation-120; Z=originN-north; units=metres",
+  "bounds": [
+    -6697.650431099464,
+    -4512.548720877618,
+    3502.722801602329,
+    2973.473918190226
+  ],
+  "initial_target": [
+    -43.88677026878577,
+    15.764602661132812,
+    205.60172581207007
+  ],
+  "street_names": {
+    "url": "labels/streets-minas.json",
+    "street_count": 286,
+    "label_count": 939,
+    "generated_at": "2026-11-10T20:29:47.017692+00:00"
+  },
+  "footprint_clearance": {
+    "area": "minas",
+    "checked_at": "2026-11-11T02:13:30.570773+00:00",
+    "fingerprint": "a7b0327971dc75ad9e4d0fa45c354e2ff80f93c3514bdeb12887854c82100a23",
+    "source_buildings": 25250,
+    "retained_buildings": 25098,
+    "blocks": 732,
+    "sidewalk_m": 1.6,
+    "additional_clearance_m": 0.4,
+    "before_overlap_m2": 36490.873,
+    "after_overlap_m2": 0,
+    "conflicts_before": 2996,
+    "omitted": 152,
+    "rotations_rejected_for_neighbors": 1347,
+    "clipped": 3422,
+    "aligned": 9454
+  },
+  "building_signature": "flat-prisms-v1-a7b0327971dc75ad9e4d0fa45c354e2ff80f93c3514bdeb12887854c82100a23",
+  "pavement": {
+    "method": "shared-terrain-facets",
+    "lift_m": 0.12
+  },
+  "sheets": [
+    "G26C6P4",
+    "G26C6P5",
+    "G26C6P6",
+    "G26C6P7",
+    "G26C6P8",
+    "G26C6P9",
+    "G26D4M7",
+    "G26D4M8",
+    "G26D4M9",
+    "G26D4N7",
+    "G26D4O1",
+    "G26D4O2",
+    "G26D4O3",
+    "G26D4O4",
+    "G26D4O5",
+    "G26D4O6",
+    "G26D4O7",
+    "G26D4O8",
+    "G26D4O9",
+    "G26D4P1",
+    "G26D4P2",
+    "G26D4P3",
+    "G26D4P4",
+    "G26D4P5",
+    "G26D4P6",
+    "G26D4P7",
+    "G26D4P8",
+    "G27A3M3",
+    "G27A3N1",
+    "G27A3N2",
+    "G27A3N3",
+    "G27B1M1",
+    "G27B1M2",
+    "G27B1M3",
+    "G27B1N1",
+    "G27B1N2",
+    "G27A3M5",
+    "G27A3M6",
+    "G27A3N4",
+    "G27A3N5",
+    "G27B1M6",
+    "G27B1N4",
+    "G27A3M8",
+    "G27A3M9",
+    "G27B1M9",
+    "G26D4N1",
+    "G26D4N4"
+  ],
+  "sheet_count": 47,
+  "coverage_km2": 35.96,
+  "building_count": 25098,
+  "height_sources": {
+    "default_estimate": 5151,
+    "mds_minus_mdt": 20098,
+    "source_height": 1
+  },
+  "tiles": [
+    {
+      "id": "1_-10",
+      "position": [
+        500,
+        0,
+        -5000
+      ],
+      "bounds": [
+        500,
+        -5000,
+        1000,
+        -4500
+      ],
+      "url": "models/minas/8653176ff78f/1_-10.glb",
+      "lod_url": "models/minas/8653176ff78f/1_-10.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/1_-10.json",
+      "buildings": 0,
+      "lod": 0,
+      "triangles": 42,
+      "bytes": 2756,
+      "draw_calls": 1
+    },
+    {
+      "id": "2_-10",
+      "position": [
+        1000,
+        0,
+        -5000
+      ],
+      "bounds": [
+        1000,
+        -5000,
+        1500,
+        -4500
+      ],
+      "url": "models/minas/8653176ff78f/2_-10.glb",
+      "lod_url": "models/minas/8653176ff78f/2_-10.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/2_-10.json",
+      "buildings": 0,
+      "lod": 0,
+      "triangles": 115,
+      "bytes": 9104,
+      "draw_calls": 4
+    },
+    {
+      "id": "1_-9",
+      "position": [
+        500,
+        0,
+        -4500
+      ],
+      "bounds": [
+        500,
+        -4500,
+        1000,
+        -4000
+      ],
+      "url": "models/minas/8653176ff78f/1_-9.glb",
+      "lod_url": "models/minas/8653176ff78f/1_-9.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/1_-9.json",
+      "buildings": 3,
+      "lod": 0,
+      "triangles": 2216,
+      "bytes": 59504,
+      "draw_calls": 2
+    },
+    {
+      "id": "2_-9",
+      "position": [
+        1000,
+        0,
+        -4500
+      ],
+      "bounds": [
+        1000,
+        -4500,
+        1500,
+        -4000
+      ],
+      "url": "models/minas/8653176ff78f/2_-9.glb",
+      "lod_url": "models/minas/8653176ff78f/2_-9.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/2_-9.json",
+      "buildings": 10,
+      "lod": 0,
+      "triangles": 7727,
+      "bytes": 230816,
+      "draw_calls": 5
+    },
+    {
+      "id": "3_-9",
+      "position": [
+        1500,
+        0,
+        -4500
+      ],
+      "bounds": [
+        1500,
+        -4500,
+        2000,
+        -4000
+      ],
+      "url": "models/minas/8653176ff78f/3_-9.glb",
+      "lod_url": "models/minas/8653176ff78f/3_-9.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/3_-9.json",
+      "buildings": 0,
+      "lod": 0,
+      "triangles": 2022,
+      "bytes": 51672,
+      "draw_calls": 1
+    },
+    {
+      "id": "1_-8",
+      "position": [
+        500,
+        0,
+        -4000
+      ],
+      "bounds": [
+        500,
+        -4000,
+        1000,
+        -3500
+      ],
+      "url": "models/minas/8653176ff78f/1_-8.glb",
+      "lod_url": "models/minas/8653176ff78f/1_-8.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/1_-8.json",
+      "buildings": 6,
+      "lod": 0,
+      "triangles": 2337,
+      "bytes": 64564,
+      "draw_calls": 2
+    },
+    {
+      "id": "2_-8",
+      "position": [
+        1000,
+        0,
+        -4000
+      ],
+      "bounds": [
+        1000,
+        -4000,
+        1500,
+        -3500
+      ],
+      "url": "models/minas/8653176ff78f/2_-8.glb",
+      "lod_url": "models/minas/8653176ff78f/2_-8.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/2_-8.json",
+      "buildings": 2,
+      "lod": 0,
+      "triangles": 6633,
+      "bytes": 186764,
+      "draw_calls": 5
+    },
+    {
+      "id": "3_-8",
+      "position": [
+        1500,
+        0,
+        -4000
+      ],
+      "bounds": [
+        1500,
+        -4000,
+        2000,
+        -3500
+      ],
+      "url": "models/minas/8653176ff78f/3_-8.glb",
+      "lod_url": "models/minas/8653176ff78f/3_-8.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/3_-8.json",
+      "buildings": 0,
+      "lod": 0,
+      "triangles": 1937,
+      "bytes": 49600,
+      "draw_calls": 1
+    },
+    {
+      "id": "1_-7",
+      "position": [
+        500,
+        0,
+        -3500
+      ],
+      "bounds": [
+        500,
+        -3500,
+        1000,
+        -3000
+      ],
+      "url": "models/minas/8653176ff78f/1_-7.glb",
+      "lod_url": "models/minas/8653176ff78f/1_-7.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/1_-7.json",
+      "buildings": 0,
+      "lod": 0,
+      "triangles": 2351,
+      "bytes": 59632,
+      "draw_calls": 1
+    },
+    {
+      "id": "2_-7",
+      "position": [
+        1000,
+        0,
+        -3500
+      ],
+      "bounds": [
+        1000,
+        -3500,
+        1500,
+        -3000
+      ],
+      "url": "models/minas/8653176ff78f/2_-7.glb",
+      "lod_url": "models/minas/8653176ff78f/2_-7.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/2_-7.json",
+      "buildings": 33,
+      "lod": 0,
+      "triangles": 10452,
+      "bytes": 343340,
+      "draw_calls": 5
+    },
+    {
+      "id": "3_-7",
+      "position": [
+        1500,
+        0,
+        -3500
+      ],
+      "bounds": [
+        1500,
+        -3500,
+        2000,
+        -3000
+      ],
+      "url": "models/minas/8653176ff78f/3_-7.glb",
+      "lod_url": "models/minas/8653176ff78f/3_-7.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/3_-7.json",
+      "buildings": 3,
+      "lod": 0,
+      "triangles": 2579,
+      "bytes": 79188,
+      "draw_calls": 5
+    },
+    {
+      "id": "-5_-6",
+      "position": [
+        -2500,
+        0,
+        -3000
+      ],
+      "bounds": [
+        -2500,
+        -3000,
+        -2000,
+        -2500
+      ],
+      "url": "models/minas/8653176ff78f/-5_-6.glb",
+      "lod_url": "models/minas/8653176ff78f/-5_-6.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-5_-6.json",
+      "buildings": 0,
+      "lod": 0,
+      "triangles": 39,
+      "bytes": 3012,
+      "draw_calls": 1
+    },
+    {
+      "id": "-4_-6",
+      "position": [
+        -2000,
+        0,
+        -3000
+      ],
+      "bounds": [
+        -2000,
+        -3000,
+        -1500,
+        -2500
+      ],
+      "url": "models/minas/8653176ff78f/-4_-6.glb",
+      "lod_url": "models/minas/8653176ff78f/-4_-6.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-4_-6.json",
+      "buildings": 6,
+      "lod": 0,
+      "triangles": 4764,
+      "bytes": 132988,
+      "draw_calls": 6
+    },
+    {
+      "id": "-3_-6",
+      "position": [
+        -1500,
+        0,
+        -3000
+      ],
+      "bounds": [
+        -1500,
+        -3000,
+        -1000,
+        -2500
+      ],
+      "url": "models/minas/8653176ff78f/-3_-6.glb",
+      "lod_url": "models/minas/8653176ff78f/-3_-6.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-3_-6.json",
+      "buildings": 23,
+      "lod": 0,
+      "triangles": 4700,
+      "bytes": 144660,
+      "draw_calls": 5
+    },
+    {
+      "id": "-2_-6",
+      "position": [
+        -1000,
+        0,
+        -3000
+      ],
+      "bounds": [
+        -1000,
+        -3000,
+        -500,
+        -2500
+      ],
+      "url": "models/minas/8653176ff78f/-2_-6.glb",
+      "lod_url": "models/minas/8653176ff78f/-2_-6.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-2_-6.json",
+      "buildings": 79,
+      "lod": 0,
+      "triangles": 6575,
+      "bytes": 247892,
+      "draw_calls": 5
+    },
+    {
+      "id": "-1_-6",
+      "position": [
+        -500,
+        0,
+        -3000
+      ],
+      "bounds": [
+        -500,
+        -3000,
+        0,
+        -2500
+      ],
+      "url": "models/minas/8653176ff78f/-1_-6.glb",
+      "lod_url": "models/minas/8653176ff78f/-1_-6.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-1_-6.json",
+      "buildings": 154,
+      "lod": 0,
+      "triangles": 10950,
+      "bytes": 464540,
+      "draw_calls": 5
+    },
+    {
+      "id": "0_-6",
+      "position": [
+        0,
+        0,
+        -3000
+      ],
+      "bounds": [
+        0,
+        -3000,
+        500,
+        -2500
+      ],
+      "url": "models/minas/8653176ff78f/0_-6.glb",
+      "lod_url": "models/minas/8653176ff78f/0_-6.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/0_-6.json",
+      "buildings": 52,
+      "lod": 0,
+      "triangles": 5435,
+      "bytes": 192408,
+      "draw_calls": 5
+    },
+    {
+      "id": "1_-6",
+      "position": [
+        500,
+        0,
+        -3000
+      ],
+      "bounds": [
+        500,
+        -3000,
+        1000,
+        -2500
+      ],
+      "url": "models/minas/8653176ff78f/1_-6.glb",
+      "lod_url": "models/minas/8653176ff78f/1_-6.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/1_-6.json",
+      "buildings": 0,
+      "lod": 0,
+      "triangles": 4221,
+      "bytes": 104928,
+      "draw_calls": 1
+    },
+    {
+      "id": "2_-6",
+      "position": [
+        1000,
+        0,
+        -3000
+      ],
+      "bounds": [
+        1000,
+        -3000,
+        1500,
+        -2500
+      ],
+      "url": "models/minas/8653176ff78f/2_-6.glb",
+      "lod_url": "models/minas/8653176ff78f/2_-6.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/2_-6.json",
+      "buildings": 10,
+      "lod": 0,
+      "triangles": 6428,
+      "bytes": 185148,
+      "draw_calls": 5
+    },
+    {
+      "id": "3_-6",
+      "position": [
+        1500,
+        0,
+        -3000
+      ],
+      "bounds": [
+        1500,
+        -3000,
+        2000,
+        -2500
+      ],
+      "url": "models/minas/8653176ff78f/3_-6.glb",
+      "lod_url": "models/minas/8653176ff78f/3_-6.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/3_-6.json",
+      "buildings": 18,
+      "lod": 0,
+      "triangles": 2907,
+      "bytes": 102120,
+      "draw_calls": 5
+    },
+    {
+      "id": "-5_-5",
+      "position": [
+        -2500,
+        0,
+        -2500
+      ],
+      "bounds": [
+        -2500,
+        -2500,
+        -2000,
+        -2000
+      ],
+      "url": "models/minas/8653176ff78f/-5_-5.glb",
+      "lod_url": "models/minas/8653176ff78f/-5_-5.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-5_-5.json",
+      "buildings": 0,
+      "lod": 0,
+      "triangles": 207,
+      "bytes": 11728,
+      "draw_calls": 4
+    },
+    {
+      "id": "-4_-5",
+      "position": [
+        -2000,
+        0,
+        -2500
+      ],
+      "bounds": [
+        -2000,
+        -2500,
+        -1500,
+        -2000
+      ],
+      "url": "models/minas/8653176ff78f/-4_-5.glb",
+      "lod_url": "models/minas/8653176ff78f/-4_-5.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-4_-5.json",
+      "buildings": 82,
+      "lod": 0,
+      "triangles": 9189,
+      "bytes": 330452,
+      "draw_calls": 5
+    },
+    {
+      "id": "-3_-5",
+      "position": [
+        -1500,
+        0,
+        -2500
+      ],
+      "bounds": [
+        -1500,
+        -2500,
+        -1000,
+        -2000
+      ],
+      "url": "models/minas/8653176ff78f/-3_-5.glb",
+      "lod_url": "models/minas/8653176ff78f/-3_-5.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-3_-5.json",
+      "buildings": 267,
+      "lod": 0,
+      "triangles": 20810,
+      "bytes": 879444,
+      "draw_calls": 6
+    },
+    {
+      "id": "-2_-5",
+      "position": [
+        -1000,
+        0,
+        -2500
+      ],
+      "bounds": [
+        -1000,
+        -2500,
+        -500,
+        -2000
+      ],
+      "url": "models/minas/8653176ff78f/-2_-5.glb",
+      "lod_url": "models/minas/8653176ff78f/-2_-5.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-2_-5.json",
+      "buildings": 588,
+      "lod": 0,
+      "triangles": 28098,
+      "bytes": 1357216,
+      "draw_calls": 6
+    },
+    {
+      "id": "-1_-5",
+      "position": [
+        -500,
+        0,
+        -2500
+      ],
+      "bounds": [
+        -500,
+        -2500,
+        0,
+        -2000
+      ],
+      "url": "models/minas/8653176ff78f/-1_-5.glb",
+      "lod_url": "models/minas/8653176ff78f/-1_-5.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-1_-5.json",
+      "buildings": 640,
+      "lod": 0,
+      "triangles": 28244,
+      "bytes": 1380668,
+      "draw_calls": 5
+    },
+    {
+      "id": "0_-5",
+      "position": [
+        0,
+        0,
+        -2500
+      ],
+      "bounds": [
+        0,
+        -2500,
+        500,
+        -2000
+      ],
+      "url": "models/minas/8653176ff78f/0_-5.glb",
+      "lod_url": "models/minas/8653176ff78f/0_-5.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/0_-5.json",
+      "buildings": 147,
+      "lod": 0,
+      "triangles": 19067,
+      "bytes": 721504,
+      "draw_calls": 5
+    },
+    {
+      "id": "1_-5",
+      "position": [
+        500,
+        0,
+        -2500
+      ],
+      "bounds": [
+        500,
+        -2500,
+        1000,
+        -2000
+      ],
+      "url": "models/minas/8653176ff78f/1_-5.glb",
+      "lod_url": "models/minas/8653176ff78f/1_-5.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/1_-5.json",
+      "buildings": 5,
+      "lod": 0,
+      "triangles": 6916,
+      "bytes": 198188,
+      "draw_calls": 5
+    },
+    {
+      "id": "2_-5",
+      "position": [
+        1000,
+        0,
+        -2500
+      ],
+      "bounds": [
+        1000,
+        -2500,
+        1500,
+        -2000
+      ],
+      "url": "models/minas/8653176ff78f/2_-5.glb",
+      "lod_url": "models/minas/8653176ff78f/2_-5.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/2_-5.json",
+      "buildings": 56,
+      "lod": 0,
+      "triangles": 8194,
+      "bytes": 277452,
+      "draw_calls": 6
+    },
+    {
+      "id": "3_-5",
+      "position": [
+        1500,
+        0,
+        -2500
+      ],
+      "bounds": [
+        1500,
+        -2500,
+        2000,
+        -2000
+      ],
+      "url": "models/minas/8653176ff78f/3_-5.glb",
+      "lod_url": "models/minas/8653176ff78f/3_-5.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/3_-5.json",
+      "buildings": 27,
+      "lod": 0,
+      "triangles": 2699,
+      "bytes": 99980,
+      "draw_calls": 5
+    },
+    {
+      "id": "-5_-4",
+      "position": [
+        -2500,
+        0,
+        -2000
+      ],
+      "bounds": [
+        -2500,
+        -2000,
+        -2000,
+        -1500
+      ],
+      "url": "models/minas/8653176ff78f/-5_-4.glb",
+      "lod_url": "models/minas/8653176ff78f/-5_-4.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-5_-4.json",
+      "buildings": 0,
+      "lod": 0,
+      "triangles": 213,
+      "bytes": 7724,
+      "draw_calls": 1
+    },
+    {
+      "id": "-4_-4",
+      "position": [
+        -2000,
+        0,
+        -2000
+      ],
+      "bounds": [
+        -2000,
+        -2000,
+        -1500,
+        -1500
+      ],
+      "url": "models/minas/8653176ff78f/-4_-4.glb",
+      "lod_url": "models/minas/8653176ff78f/-4_-4.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-4_-4.json",
+      "buildings": 0,
+      "lod": 0,
+      "triangles": 5000,
+      "bytes": 123616,
+      "draw_calls": 1
+    },
+    {
+      "id": "-3_-4",
+      "position": [
+        -1500,
+        0,
+        -2000
+      ],
+      "bounds": [
+        -1500,
+        -2000,
+        -1000,
+        -1500
+      ],
+      "url": "models/minas/8653176ff78f/-3_-4.glb",
+      "lod_url": "models/minas/8653176ff78f/-3_-4.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-3_-4.json",
+      "buildings": 308,
+      "lod": 0,
+      "triangles": 18905,
+      "bytes": 828968,
+      "draw_calls": 6
+    },
+    {
+      "id": "-2_-4",
+      "position": [
+        -1000,
+        0,
+        -2000
+      ],
+      "bounds": [
+        -1000,
+        -2000,
+        -500,
+        -1500
+      ],
+      "url": "models/minas/8653176ff78f/-2_-4.glb",
+      "lod_url": "models/minas/8653176ff78f/-2_-4.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-2_-4.json",
+      "buildings": 758,
+      "lod": 0,
+      "triangles": 33247,
+      "bytes": 1620820,
+      "draw_calls": 5
+    },
+    {
+      "id": "-1_-4",
+      "position": [
+        -500,
+        0,
+        -2000
+      ],
+      "bounds": [
+        -500,
+        -2000,
+        0,
+        -1500
+      ],
+      "url": "models/minas/8653176ff78f/-1_-4.glb",
+      "lod_url": "models/minas/8653176ff78f/-1_-4.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-1_-4.json",
+      "buildings": 558,
+      "lod": 0,
+      "triangles": 29097,
+      "bytes": 1369160,
+      "draw_calls": 6
+    },
+    {
+      "id": "0_-4",
+      "position": [
+        0,
+        0,
+        -2000
+      ],
+      "bounds": [
+        0,
+        -2000,
+        500,
+        -1500
+      ],
+      "url": "models/minas/8653176ff78f/0_-4.glb",
+      "lod_url": "models/minas/8653176ff78f/0_-4.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/0_-4.json",
+      "buildings": 261,
+      "lod": 0,
+      "triangles": 20955,
+      "bytes": 871712,
+      "draw_calls": 6
+    },
+    {
+      "id": "1_-4",
+      "position": [
+        500,
+        0,
+        -2000
+      ],
+      "bounds": [
+        500,
+        -2000,
+        1000,
+        -1500
+      ],
+      "url": "models/minas/8653176ff78f/1_-4.glb",
+      "lod_url": "models/minas/8653176ff78f/1_-4.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/1_-4.json",
+      "buildings": 12,
+      "lod": 0,
+      "triangles": 8021,
+      "bytes": 243536,
+      "draw_calls": 5
+    },
+    {
+      "id": "2_-4",
+      "position": [
+        1000,
+        0,
+        -2000
+      ],
+      "bounds": [
+        1000,
+        -2000,
+        1500,
+        -1500
+      ],
+      "url": "models/minas/8653176ff78f/2_-4.glb",
+      "lod_url": "models/minas/8653176ff78f/2_-4.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/2_-4.json",
+      "buildings": 174,
+      "lod": 0,
+      "triangles": 16203,
+      "bytes": 637468,
+      "draw_calls": 6
+    },
+    {
+      "id": "3_-4",
+      "position": [
+        1500,
+        0,
+        -2000
+      ],
+      "bounds": [
+        1500,
+        -2000,
+        2000,
+        -1500
+      ],
+      "url": "models/minas/8653176ff78f/3_-4.glb",
+      "lod_url": "models/minas/8653176ff78f/3_-4.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/3_-4.json",
+      "buildings": 58,
+      "lod": 0,
+      "triangles": 10928,
+      "bytes": 375848,
+      "draw_calls": 6
+    },
+    {
+      "id": "4_-4",
+      "position": [
+        2000,
+        0,
+        -2000
+      ],
+      "bounds": [
+        2000,
+        -2000,
+        2500,
+        -1500
+      ],
+      "url": "models/minas/8653176ff78f/4_-4.glb",
+      "lod_url": "models/minas/8653176ff78f/4_-4.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/4_-4.json",
+      "buildings": 20,
+      "lod": 0,
+      "triangles": 6722,
+      "bytes": 202120,
+      "draw_calls": 5
+    },
+    {
+      "id": "5_-4",
+      "position": [
+        2500,
+        0,
+        -2000
+      ],
+      "bounds": [
+        2500,
+        -2000,
+        3000,
+        -1500
+      ],
+      "url": "models/minas/8653176ff78f/5_-4.glb",
+      "lod_url": "models/minas/8653176ff78f/5_-4.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/5_-4.json",
+      "buildings": 23,
+      "lod": 0,
+      "triangles": 6828,
+      "bytes": 208328,
+      "draw_calls": 5
+    },
+    {
+      "id": "6_-4",
+      "position": [
+        3000,
+        0,
+        -2000
+      ],
+      "bounds": [
+        3000,
+        -2000,
+        3500,
+        -1500
+      ],
+      "url": "models/minas/8653176ff78f/6_-4.glb",
+      "lod_url": "models/minas/8653176ff78f/6_-4.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/6_-4.json",
+      "buildings": 1,
+      "lod": 0,
+      "triangles": 5603,
+      "bytes": 152996,
+      "draw_calls": 5
+    },
+    {
+      "id": "7_-4",
+      "position": [
+        3500,
+        0,
+        -2000
+      ],
+      "bounds": [
+        3500,
+        -2000,
+        4000,
+        -1500
+      ],
+      "url": "models/minas/8653176ff78f/7_-4.glb",
+      "lod_url": "models/minas/8653176ff78f/7_-4.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/7_-4.json",
+      "buildings": 0,
+      "lod": 0,
+      "triangles": 0,
+      "bytes": 168,
+      "draw_calls": 0
+    },
+    {
+      "id": "-10_-3",
+      "position": [
+        -5000,
+        0,
+        -1500
+      ],
+      "bounds": [
+        -5000,
+        -1500,
+        -4500,
+        -1000
+      ],
+      "url": "models/minas/8653176ff78f/-10_-3.glb",
+      "lod_url": "models/minas/8653176ff78f/-10_-3.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-10_-3.json",
+      "buildings": 0,
+      "lod": 0,
+      "triangles": 3120,
+      "bytes": 97444,
+      "draw_calls": 4
+    },
+    {
+      "id": "-9_-3",
+      "position": [
+        -4500,
+        0,
+        -1500
+      ],
+      "bounds": [
+        -4500,
+        -1500,
+        -4000,
+        -1000
+      ],
+      "url": "models/minas/8653176ff78f/-9_-3.glb",
+      "lod_url": "models/minas/8653176ff78f/-9_-3.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-9_-3.json",
+      "buildings": 8,
+      "lod": 0,
+      "triangles": 3480,
+      "bytes": 104316,
+      "draw_calls": 5
+    },
+    {
+      "id": "-8_-3",
+      "position": [
+        -4000,
+        0,
+        -1500
+      ],
+      "bounds": [
+        -4000,
+        -1500,
+        -3500,
+        -1000
+      ],
+      "url": "models/minas/8653176ff78f/-8_-3.glb",
+      "lod_url": "models/minas/8653176ff78f/-8_-3.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-8_-3.json",
+      "buildings": 9,
+      "lod": 0,
+      "triangles": 3637,
+      "bytes": 112412,
+      "draw_calls": 5
+    },
+    {
+      "id": "-7_-3",
+      "position": [
+        -3500,
+        0,
+        -1500
+      ],
+      "bounds": [
+        -3500,
+        -1500,
+        -3000,
+        -1000
+      ],
+      "url": "models/minas/8653176ff78f/-7_-3.glb",
+      "lod_url": "models/minas/8653176ff78f/-7_-3.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-7_-3.json",
+      "buildings": 9,
+      "lod": 0,
+      "triangles": 2662,
+      "bytes": 75596,
+      "draw_calls": 2
+    },
+    {
+      "id": "-6_-3",
+      "position": [
+        -3000,
+        0,
+        -1500
+      ],
+      "bounds": [
+        -3000,
+        -1500,
+        -2500,
+        -1000
+      ],
+      "url": "models/minas/8653176ff78f/-6_-3.glb",
+      "lod_url": "models/minas/8653176ff78f/-6_-3.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-6_-3.json",
+      "buildings": 10,
+      "lod": 0,
+      "triangles": 2591,
+      "bytes": 74572,
+      "draw_calls": 2
+    },
+    {
+      "id": "-5_-3",
+      "position": [
+        -2500,
+        0,
+        -1500
+      ],
+      "bounds": [
+        -2500,
+        -1500,
+        -2000,
+        -1000
+      ],
+      "url": "models/minas/8653176ff78f/-5_-3.glb",
+      "lod_url": "models/minas/8653176ff78f/-5_-3.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-5_-3.json",
+      "buildings": 7,
+      "lod": 0,
+      "triangles": 4298,
+      "bytes": 136168,
+      "draw_calls": 5
+    },
+    {
+      "id": "-4_-3",
+      "position": [
+        -2000,
+        0,
+        -1500
+      ],
+      "bounds": [
+        -2000,
+        -1500,
+        -1500,
+        -1000
+      ],
+      "url": "models/minas/8653176ff78f/-4_-3.glb",
+      "lod_url": "models/minas/8653176ff78f/-4_-3.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-4_-3.json",
+      "buildings": 4,
+      "lod": 0,
+      "triangles": 6974,
+      "bytes": 199792,
+      "draw_calls": 6
+    },
+    {
+      "id": "-3_-3",
+      "position": [
+        -1500,
+        0,
+        -1500
+      ],
+      "bounds": [
+        -1500,
+        -1500,
+        -1000,
+        -1000
+      ],
+      "url": "models/minas/8653176ff78f/-3_-3.glb",
+      "lod_url": "models/minas/8653176ff78f/-3_-3.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-3_-3.json",
+      "buildings": 52,
+      "lod": 0,
+      "triangles": 8884,
+      "bytes": 296436,
+      "draw_calls": 5
+    },
+    {
+      "id": "-2_-3",
+      "position": [
+        -1000,
+        0,
+        -1500
+      ],
+      "bounds": [
+        -1000,
+        -1500,
+        -500,
+        -1000
+      ],
+      "url": "models/minas/8653176ff78f/-2_-3.glb",
+      "lod_url": "models/minas/8653176ff78f/-2_-3.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-2_-3.json",
+      "buildings": 435,
+      "lod": 0,
+      "triangles": 24401,
+      "bytes": 1102464,
+      "draw_calls": 6
+    },
+    {
+      "id": "-1_-3",
+      "position": [
+        -500,
+        0,
+        -1500
+      ],
+      "bounds": [
+        -500,
+        -1500,
+        0,
+        -1000
+      ],
+      "url": "models/minas/8653176ff78f/-1_-3.glb",
+      "lod_url": "models/minas/8653176ff78f/-1_-3.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-1_-3.json",
+      "buildings": 571,
+      "lod": 0,
+      "triangles": 24459,
+      "bytes": 1200996,
+      "draw_calls": 5
+    },
+    {
+      "id": "0_-3",
+      "position": [
+        0,
+        0,
+        -1500
+      ],
+      "bounds": [
+        0,
+        -1500,
+        500,
+        -1000
+      ],
+      "url": "models/minas/8653176ff78f/0_-3.glb",
+      "lod_url": "models/minas/8653176ff78f/0_-3.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/0_-3.json",
+      "buildings": 118,
+      "lod": 0,
+      "triangles": 11705,
+      "bytes": 444020,
+      "draw_calls": 5
+    },
+    {
+      "id": "1_-3",
+      "position": [
+        500,
+        0,
+        -1500
+      ],
+      "bounds": [
+        500,
+        -1500,
+        1000,
+        -1000
+      ],
+      "url": "models/minas/8653176ff78f/1_-3.glb",
+      "lod_url": "models/minas/8653176ff78f/1_-3.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/1_-3.json",
+      "buildings": 291,
+      "lod": 0,
+      "triangles": 18418,
+      "bytes": 815428,
+      "draw_calls": 6
+    },
+    {
+      "id": "2_-3",
+      "position": [
+        1000,
+        0,
+        -1500
+      ],
+      "bounds": [
+        1000,
+        -1500,
+        1500,
+        -1000
+      ],
+      "url": "models/minas/8653176ff78f/2_-3.glb",
+      "lod_url": "models/minas/8653176ff78f/2_-3.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/2_-3.json",
+      "buildings": 389,
+      "lod": 0,
+      "triangles": 39659,
+      "bytes": 1617320,
+      "draw_calls": 6
+    },
+    {
+      "id": "3_-3",
+      "position": [
+        1500,
+        0,
+        -1500
+      ],
+      "bounds": [
+        1500,
+        -1500,
+        2000,
+        -1000
+      ],
+      "url": "models/minas/8653176ff78f/3_-3.glb",
+      "lod_url": "models/minas/8653176ff78f/3_-3.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/3_-3.json",
+      "buildings": 359,
+      "lod": 0,
+      "triangles": 27320,
+      "bytes": 1148384,
+      "draw_calls": 6
+    },
+    {
+      "id": "4_-3",
+      "position": [
+        2000,
+        0,
+        -1500
+      ],
+      "bounds": [
+        2000,
+        -1500,
+        2500,
+        -1000
+      ],
+      "url": "models/minas/8653176ff78f/4_-3.glb",
+      "lod_url": "models/minas/8653176ff78f/4_-3.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/4_-3.json",
+      "buildings": 382,
+      "lod": 0,
+      "triangles": 19532,
+      "bytes": 889040,
+      "draw_calls": 6
+    },
+    {
+      "id": "5_-3",
+      "position": [
+        2500,
+        0,
+        -1500
+      ],
+      "bounds": [
+        2500,
+        -1500,
+        3000,
+        -1000
+      ],
+      "url": "models/minas/8653176ff78f/5_-3.glb",
+      "lod_url": "models/minas/8653176ff78f/5_-3.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/5_-3.json",
+      "buildings": 79,
+      "lod": 0,
+      "triangles": 9472,
+      "bytes": 339424,
+      "draw_calls": 6
+    },
+    {
+      "id": "6_-3",
+      "position": [
+        3000,
+        0,
+        -1500
+      ],
+      "bounds": [
+        3000,
+        -1500,
+        3500,
+        -1000
+      ],
+      "url": "models/minas/8653176ff78f/6_-3.glb",
+      "lod_url": "models/minas/8653176ff78f/6_-3.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/6_-3.json",
+      "buildings": 9,
+      "lod": 0,
+      "triangles": 5695,
+      "bytes": 158768,
+      "draw_calls": 5
+    },
+    {
+      "id": "-10_-2",
+      "position": [
+        -5000,
+        0,
+        -1000
+      ],
+      "bounds": [
+        -5000,
+        -1000,
+        -4500,
+        -500
+      ],
+      "url": "models/minas/8653176ff78f/-10_-2.glb",
+      "lod_url": "models/minas/8653176ff78f/-10_-2.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-10_-2.json",
+      "buildings": 2,
+      "lod": 0,
+      "triangles": 3578,
+      "bytes": 101416,
+      "draw_calls": 5
+    },
+    {
+      "id": "-9_-2",
+      "position": [
+        -4500,
+        0,
+        -1000
+      ],
+      "bounds": [
+        -4500,
+        -1000,
+        -4000,
+        -500
+      ],
+      "url": "models/minas/8653176ff78f/-9_-2.glb",
+      "lod_url": "models/minas/8653176ff78f/-9_-2.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-9_-2.json",
+      "buildings": 9,
+      "lod": 0,
+      "triangles": 12981,
+      "bytes": 416728,
+      "draw_calls": 5
+    },
+    {
+      "id": "-8_-2",
+      "position": [
+        -4000,
+        0,
+        -1000
+      ],
+      "bounds": [
+        -4000,
+        -1000,
+        -3500,
+        -500
+      ],
+      "url": "models/minas/8653176ff78f/-8_-2.glb",
+      "lod_url": "models/minas/8653176ff78f/-8_-2.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-8_-2.json",
+      "buildings": 11,
+      "lod": 0,
+      "triangles": 9212,
+      "bytes": 279268,
+      "draw_calls": 6
+    },
+    {
+      "id": "-7_-2",
+      "position": [
+        -3500,
+        0,
+        -1000
+      ],
+      "bounds": [
+        -3500,
+        -1000,
+        -3000,
+        -500
+      ],
+      "url": "models/minas/8653176ff78f/-7_-2.glb",
+      "lod_url": "models/minas/8653176ff78f/-7_-2.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-7_-2.json",
+      "buildings": 6,
+      "lod": 0,
+      "triangles": 6069,
+      "bytes": 168540,
+      "draw_calls": 6
+    },
+    {
+      "id": "-6_-2",
+      "position": [
+        -3000,
+        0,
+        -1000
+      ],
+      "bounds": [
+        -3000,
+        -1000,
+        -2500,
+        -500
+      ],
+      "url": "models/minas/8653176ff78f/-6_-2.glb",
+      "lod_url": "models/minas/8653176ff78f/-6_-2.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-6_-2.json",
+      "buildings": 3,
+      "lod": 0,
+      "triangles": 5036,
+      "bytes": 127592,
+      "draw_calls": 2
+    },
+    {
+      "id": "-5_-2",
+      "position": [
+        -2500,
+        0,
+        -1000
+      ],
+      "bounds": [
+        -2500,
+        -1000,
+        -2000,
+        -500
+      ],
+      "url": "models/minas/8653176ff78f/-5_-2.glb",
+      "lod_url": "models/minas/8653176ff78f/-5_-2.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-5_-2.json",
+      "buildings": 7,
+      "lod": 0,
+      "triangles": 5084,
+      "bytes": 131656,
+      "draw_calls": 2
+    },
+    {
+      "id": "-4_-2",
+      "position": [
+        -2000,
+        0,
+        -1000
+      ],
+      "bounds": [
+        -2000,
+        -1000,
+        -1500,
+        -500
+      ],
+      "url": "models/minas/8653176ff78f/-4_-2.glb",
+      "lod_url": "models/minas/8653176ff78f/-4_-2.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-4_-2.json",
+      "buildings": 4,
+      "lod": 0,
+      "triangles": 5064,
+      "bytes": 129984,
+      "draw_calls": 2
+    },
+    {
+      "id": "-3_-2",
+      "position": [
+        -1500,
+        0,
+        -1000
+      ],
+      "bounds": [
+        -1500,
+        -1000,
+        -1000,
+        -500
+      ],
+      "url": "models/minas/8653176ff78f/-3_-2.glb",
+      "lod_url": "models/minas/8653176ff78f/-3_-2.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-3_-2.json",
+      "buildings": 345,
+      "lod": 0,
+      "triangles": 16310,
+      "bytes": 751264,
+      "draw_calls": 6
+    },
+    {
+      "id": "-2_-2",
+      "position": [
+        -1000,
+        0,
+        -1000
+      ],
+      "bounds": [
+        -1000,
+        -1000,
+        -500,
+        -500
+      ],
+      "url": "models/minas/8653176ff78f/-2_-2.glb",
+      "lod_url": "models/minas/8653176ff78f/-2_-2.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-2_-2.json",
+      "buildings": 574,
+      "lod": 0,
+      "triangles": 34838,
+      "bytes": 1594428,
+      "draw_calls": 6
+    },
+    {
+      "id": "-1_-2",
+      "position": [
+        -500,
+        0,
+        -1000
+      ],
+      "bounds": [
+        -500,
+        -1000,
+        0,
+        -500
+      ],
+      "url": "models/minas/8653176ff78f/-1_-2.glb",
+      "lod_url": "models/minas/8653176ff78f/-1_-2.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-1_-2.json",
+      "buildings": 656,
+      "lod": 0,
+      "triangles": 33496,
+      "bytes": 1613976,
+      "draw_calls": 5
+    },
+    {
+      "id": "0_-2",
+      "position": [
+        0,
+        0,
+        -1000
+      ],
+      "bounds": [
+        0,
+        -1000,
+        500,
+        -500
+      ],
+      "url": "models/minas/8653176ff78f/0_-2.glb",
+      "lod_url": "models/minas/8653176ff78f/0_-2.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/0_-2.json",
+      "buildings": 355,
+      "lod": 0,
+      "triangles": 22699,
+      "bytes": 996656,
+      "draw_calls": 6
+    },
+    {
+      "id": "1_-2",
+      "position": [
+        500,
+        0,
+        -1000
+      ],
+      "bounds": [
+        500,
+        -1000,
+        1000,
+        -500
+      ],
+      "url": "models/minas/8653176ff78f/1_-2.glb",
+      "lod_url": "models/minas/8653176ff78f/1_-2.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/1_-2.json",
+      "buildings": 740,
+      "lod": 0,
+      "triangles": 30081,
+      "bytes": 1521976,
+      "draw_calls": 6
+    },
+    {
+      "id": "2_-2",
+      "position": [
+        1000,
+        0,
+        -1000
+      ],
+      "bounds": [
+        1000,
+        -1000,
+        1500,
+        -500
+      ],
+      "url": "models/minas/8653176ff78f/2_-2.glb",
+      "lod_url": "models/minas/8653176ff78f/2_-2.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/2_-2.json",
+      "buildings": 771,
+      "lod": 0,
+      "triangles": 33243,
+      "bytes": 1644496,
+      "draw_calls": 5
+    },
+    {
+      "id": "3_-2",
+      "position": [
+        1500,
+        0,
+        -1000
+      ],
+      "bounds": [
+        1500,
+        -1000,
+        2000,
+        -500
+      ],
+      "url": "models/minas/8653176ff78f/3_-2.glb",
+      "lod_url": "models/minas/8653176ff78f/3_-2.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/3_-2.json",
+      "buildings": 362,
+      "lod": 0,
+      "triangles": 20012,
+      "bytes": 894864,
+      "draw_calls": 5
+    },
+    {
+      "id": "4_-2",
+      "position": [
+        2000,
+        0,
+        -1000
+      ],
+      "bounds": [
+        2000,
+        -1000,
+        2500,
+        -500
+      ],
+      "url": "models/minas/8653176ff78f/4_-2.glb",
+      "lod_url": "models/minas/8653176ff78f/4_-2.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/4_-2.json",
+      "buildings": 303,
+      "lod": 0,
+      "triangles": 16859,
+      "bytes": 743904,
+      "draw_calls": 5
+    },
+    {
+      "id": "5_-2",
+      "position": [
+        2500,
+        0,
+        -1000
+      ],
+      "bounds": [
+        2500,
+        -1000,
+        3000,
+        -500
+      ],
+      "url": "models/minas/8653176ff78f/5_-2.glb",
+      "lod_url": "models/minas/8653176ff78f/5_-2.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/5_-2.json",
+      "buildings": 128,
+      "lod": 0,
+      "triangles": 15574,
+      "bytes": 588772,
+      "draw_calls": 6
+    },
+    {
+      "id": "6_-2",
+      "position": [
+        3000,
+        0,
+        -1000
+      ],
+      "bounds": [
+        3000,
+        -1000,
+        3500,
+        -500
+      ],
+      "url": "models/minas/8653176ff78f/6_-2.glb",
+      "lod_url": "models/minas/8653176ff78f/6_-2.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/6_-2.json",
+      "buildings": 59,
+      "lod": 0,
+      "triangles": 7860,
+      "bytes": 266976,
+      "draw_calls": 5
+    },
+    {
+      "id": "-10_-1",
+      "position": [
+        -5000,
+        0,
+        -500
+      ],
+      "bounds": [
+        -5000,
+        -500,
+        -4500,
+        0
+      ],
+      "url": "models/minas/8653176ff78f/-10_-1.glb",
+      "lod_url": "models/minas/8653176ff78f/-10_-1.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-10_-1.json",
+      "buildings": 0,
+      "lod": 0,
+      "triangles": 7167,
+      "bytes": 226440,
+      "draw_calls": 4
+    },
+    {
+      "id": "-9_-1",
+      "position": [
+        -4500,
+        0,
+        -500
+      ],
+      "bounds": [
+        -4500,
+        -500,
+        -4000,
+        0
+      ],
+      "url": "models/minas/8653176ff78f/-9_-1.glb",
+      "lod_url": "models/minas/8653176ff78f/-9_-1.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-9_-1.json",
+      "buildings": 27,
+      "lod": 0,
+      "triangles": 7320,
+      "bytes": 227188,
+      "draw_calls": 5
+    },
+    {
+      "id": "-8_-1",
+      "position": [
+        -4000,
+        0,
+        -500
+      ],
+      "bounds": [
+        -4000,
+        -500,
+        -3500,
+        0
+      ],
+      "url": "models/minas/8653176ff78f/-8_-1.glb",
+      "lod_url": "models/minas/8653176ff78f/-8_-1.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-8_-1.json",
+      "buildings": 20,
+      "lod": 0,
+      "triangles": 10012,
+      "bytes": 314384,
+      "draw_calls": 6
+    },
+    {
+      "id": "-7_-1",
+      "position": [
+        -3500,
+        0,
+        -500
+      ],
+      "bounds": [
+        -3500,
+        -500,
+        -3000,
+        0
+      ],
+      "url": "models/minas/8653176ff78f/-7_-1.glb",
+      "lod_url": "models/minas/8653176ff78f/-7_-1.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-7_-1.json",
+      "buildings": 50,
+      "lod": 0,
+      "triangles": 16476,
+      "bytes": 559480,
+      "draw_calls": 6
+    },
+    {
+      "id": "-6_-1",
+      "position": [
+        -3000,
+        0,
+        -500
+      ],
+      "bounds": [
+        -3000,
+        -500,
+        -2500,
+        0
+      ],
+      "url": "models/minas/8653176ff78f/-6_-1.glb",
+      "lod_url": "models/minas/8653176ff78f/-6_-1.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-6_-1.json",
+      "buildings": 322,
+      "lod": 0,
+      "triangles": 18885,
+      "bytes": 829716,
+      "draw_calls": 6
+    },
+    {
+      "id": "-5_-1",
+      "position": [
+        -2500,
+        0,
+        -500
+      ],
+      "bounds": [
+        -2500,
+        -500,
+        -2000,
+        0
+      ],
+      "url": "models/minas/8653176ff78f/-5_-1.glb",
+      "lod_url": "models/minas/8653176ff78f/-5_-1.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-5_-1.json",
+      "buildings": 16,
+      "lod": 0,
+      "triangles": 9524,
+      "bytes": 299340,
+      "draw_calls": 5
+    },
+    {
+      "id": "-4_-1",
+      "position": [
+        -2000,
+        0,
+        -500
+      ],
+      "bounds": [
+        -2000,
+        -500,
+        -1500,
+        0
+      ],
+      "url": "models/minas/8653176ff78f/-4_-1.glb",
+      "lod_url": "models/minas/8653176ff78f/-4_-1.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-4_-1.json",
+      "buildings": 2,
+      "lod": 0,
+      "triangles": 5024,
+      "bytes": 126592,
+      "draw_calls": 2
+    },
+    {
+      "id": "-3_-1",
+      "position": [
+        -1500,
+        0,
+        -500
+      ],
+      "bounds": [
+        -1500,
+        -500,
+        -1000,
+        0
+      ],
+      "url": "models/minas/8653176ff78f/-3_-1.glb",
+      "lod_url": "models/minas/8653176ff78f/-3_-1.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-3_-1.json",
+      "buildings": 201,
+      "lod": 0,
+      "triangles": 12967,
+      "bytes": 540736,
+      "draw_calls": 6
+    },
+    {
+      "id": "-2_-1",
+      "position": [
+        -1000,
+        0,
+        -500
+      ],
+      "bounds": [
+        -1000,
+        -500,
+        -500,
+        0
+      ],
+      "url": "models/minas/8653176ff78f/-2_-1.glb",
+      "lod_url": "models/minas/8653176ff78f/-2_-1.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-2_-1.json",
+      "buildings": 711,
+      "lod": 0,
+      "triangles": 34485,
+      "bytes": 1674788,
+      "draw_calls": 6
+    },
+    {
+      "id": "-1_-1",
+      "position": [
+        -500,
+        0,
+        -500
+      ],
+      "bounds": [
+        -500,
+        -500,
+        0,
+        0
+      ],
+      "url": "models/minas/8653176ff78f/-1_-1.glb",
+      "lod_url": "models/minas/8653176ff78f/-1_-1.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-1_-1.json",
+      "buildings": 1002,
+      "lod": 0,
+      "triangles": 37712,
+      "bytes": 1970112,
+      "draw_calls": 6
+    },
+    {
+      "id": "0_-1",
+      "position": [
+        0,
+        0,
+        -500
+      ],
+      "bounds": [
+        0,
+        -500,
+        500,
+        0
+      ],
+      "url": "models/minas/8653176ff78f/0_-1.glb",
+      "lod_url": "models/minas/8653176ff78f/0_-1.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/0_-1.json",
+      "buildings": 1004,
+      "lod": 0,
+      "triangles": 37665,
+      "bytes": 1999716,
+      "draw_calls": 5
+    },
+    {
+      "id": "1_-1",
+      "position": [
+        500,
+        0,
+        -500
+      ],
+      "bounds": [
+        500,
+        -500,
+        1000,
+        0
+      ],
+      "url": "models/minas/8653176ff78f/1_-1.glb",
+      "lod_url": "models/minas/8653176ff78f/1_-1.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/1_-1.json",
+      "buildings": 673,
+      "lod": 0,
+      "triangles": 30117,
+      "bytes": 1504488,
+      "draw_calls": 6
+    },
+    {
+      "id": "2_-1",
+      "position": [
+        1000,
+        0,
+        -500
+      ],
+      "bounds": [
+        1000,
+        -500,
+        1500,
+        0
+      ],
+      "url": "models/minas/8653176ff78f/2_-1.glb",
+      "lod_url": "models/minas/8653176ff78f/2_-1.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/2_-1.json",
+      "buildings": 534,
+      "lod": 0,
+      "triangles": 30195,
+      "bytes": 1401684,
+      "draw_calls": 6
+    },
+    {
+      "id": "3_-1",
+      "position": [
+        1500,
+        0,
+        -500
+      ],
+      "bounds": [
+        1500,
+        -500,
+        2000,
+        0
+      ],
+      "url": "models/minas/8653176ff78f/3_-1.glb",
+      "lod_url": "models/minas/8653176ff78f/3_-1.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/3_-1.json",
+      "buildings": 383,
+      "lod": 0,
+      "triangles": 25730,
+      "bytes": 1099700,
+      "draw_calls": 6
+    },
+    {
+      "id": "4_-1",
+      "position": [
+        2000,
+        0,
+        -500
+      ],
+      "bounds": [
+        2000,
+        -500,
+        2500,
+        0
+      ],
+      "url": "models/minas/8653176ff78f/4_-1.glb",
+      "lod_url": "models/minas/8653176ff78f/4_-1.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/4_-1.json",
+      "buildings": 27,
+      "lod": 0,
+      "triangles": 10374,
+      "bytes": 333484,
+      "draw_calls": 6
+    },
+    {
+      "id": "5_-1",
+      "position": [
+        2500,
+        0,
+        -500
+      ],
+      "bounds": [
+        2500,
+        -500,
+        3000,
+        0
+      ],
+      "url": "models/minas/8653176ff78f/5_-1.glb",
+      "lod_url": "models/minas/8653176ff78f/5_-1.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/5_-1.json",
+      "buildings": 0,
+      "lod": 0,
+      "triangles": 3647,
+      "bytes": 111076,
+      "draw_calls": 4
+    },
+    {
+      "id": "6_-1",
+      "position": [
+        3000,
+        0,
+        -500
+      ],
+      "bounds": [
+        3000,
+        -500,
+        3500,
+        0
+      ],
+      "url": "models/minas/8653176ff78f/6_-1.glb",
+      "lod_url": "models/minas/8653176ff78f/6_-1.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/6_-1.json",
+      "buildings": 5,
+      "lod": 0,
+      "triangles": 1872,
+      "bytes": 52616,
+      "draw_calls": 2
+    },
+    {
+      "id": "-12_0",
+      "position": [
+        -6000,
+        0,
+        0
+      ],
+      "bounds": [
+        -6000,
+        0,
+        -5500,
+        500
+      ],
+      "url": "models/minas/8653176ff78f/-12_0.glb",
+      "lod_url": "models/minas/8653176ff78f/-12_0.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-12_0.json",
+      "buildings": 0,
+      "lod": 0,
+      "triangles": 623,
+      "bytes": 16952,
+      "draw_calls": 1
+    },
+    {
+      "id": "-11_0",
+      "position": [
+        -5500,
+        0,
+        0
+      ],
+      "bounds": [
+        -5500,
+        0,
+        -5000,
+        500
+      ],
+      "url": "models/minas/8653176ff78f/-11_0.glb",
+      "lod_url": "models/minas/8653176ff78f/-11_0.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-11_0.json",
+      "buildings": 0,
+      "lod": 0,
+      "triangles": 2254,
+      "bytes": 71564,
+      "draw_calls": 4
+    },
+    {
+      "id": "-10_0",
+      "position": [
+        -5000,
+        0,
+        0
+      ],
+      "bounds": [
+        -5000,
+        0,
+        -4500,
+        500
+      ],
+      "url": "models/minas/8653176ff78f/-10_0.glb",
+      "lod_url": "models/minas/8653176ff78f/-10_0.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-10_0.json",
+      "buildings": 0,
+      "lod": 0,
+      "triangles": 3580,
+      "bytes": 89728,
+      "draw_calls": 1
+    },
+    {
+      "id": "-9_0",
+      "position": [
+        -4500,
+        0,
+        0
+      ],
+      "bounds": [
+        -4500,
+        0,
+        -4000,
+        500
+      ],
+      "url": "models/minas/8653176ff78f/-9_0.glb",
+      "lod_url": "models/minas/8653176ff78f/-9_0.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-9_0.json",
+      "buildings": 22,
+      "lod": 0,
+      "triangles": 15475,
+      "bytes": 517180,
+      "draw_calls": 5
+    },
+    {
+      "id": "-8_0",
+      "position": [
+        -4000,
+        0,
+        0
+      ],
+      "bounds": [
+        -4000,
+        0,
+        -3500,
+        500
+      ],
+      "url": "models/minas/8653176ff78f/-8_0.glb",
+      "lod_url": "models/minas/8653176ff78f/-8_0.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-8_0.json",
+      "buildings": 60,
+      "lod": 0,
+      "triangles": 18590,
+      "bytes": 651880,
+      "draw_calls": 5
+    },
+    {
+      "id": "-7_0",
+      "position": [
+        -3500,
+        0,
+        0
+      ],
+      "bounds": [
+        -3500,
+        0,
+        -3000,
+        500
+      ],
+      "url": "models/minas/8653176ff78f/-7_0.glb",
+      "lod_url": "models/minas/8653176ff78f/-7_0.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-7_0.json",
+      "buildings": 186,
+      "lod": 0,
+      "triangles": 15617,
+      "bytes": 639780,
+      "draw_calls": 6
+    },
+    {
+      "id": "-6_0",
+      "position": [
+        -3000,
+        0,
+        0
+      ],
+      "bounds": [
+        -3000,
+        0,
+        -2500,
+        500
+      ],
+      "url": "models/minas/8653176ff78f/-6_0.glb",
+      "lod_url": "models/minas/8653176ff78f/-6_0.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-6_0.json",
+      "buildings": 143,
+      "lod": 0,
+      "triangles": 12109,
+      "bytes": 472868,
+      "draw_calls": 5
+    },
+    {
+      "id": "-5_0",
+      "position": [
+        -2500,
+        0,
+        0
+      ],
+      "bounds": [
+        -2500,
+        0,
+        -2000,
+        500
+      ],
+      "url": "models/minas/8653176ff78f/-5_0.glb",
+      "lod_url": "models/minas/8653176ff78f/-5_0.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-5_0.json",
+      "buildings": 181,
+      "lod": 0,
+      "triangles": 16383,
+      "bytes": 647916,
+      "draw_calls": 6
+    },
+    {
+      "id": "-4_0",
+      "position": [
+        -2000,
+        0,
+        0
+      ],
+      "bounds": [
+        -2000,
+        0,
+        -1500,
+        500
+      ],
+      "url": "models/minas/8653176ff78f/-4_0.glb",
+      "lod_url": "models/minas/8653176ff78f/-4_0.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-4_0.json",
+      "buildings": 343,
+      "lod": 0,
+      "triangles": 21131,
+      "bytes": 928672,
+      "draw_calls": 5
+    },
+    {
+      "id": "-3_0",
+      "position": [
+        -1500,
+        0,
+        0
+      ],
+      "bounds": [
+        -1500,
+        0,
+        -1000,
+        500
+      ],
+      "url": "models/minas/8653176ff78f/-3_0.glb",
+      "lod_url": "models/minas/8653176ff78f/-3_0.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-3_0.json",
+      "buildings": 302,
+      "lod": 0,
+      "triangles": 22626,
+      "bytes": 961872,
+      "draw_calls": 6
+    },
+    {
+      "id": "-2_0",
+      "position": [
+        -1000,
+        0,
+        0
+      ],
+      "bounds": [
+        -1000,
+        0,
+        -500,
+        500
+      ],
+      "url": "models/minas/8653176ff78f/-2_0.glb",
+      "lod_url": "models/minas/8653176ff78f/-2_0.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-2_0.json",
+      "buildings": 453,
+      "lod": 0,
+      "triangles": 36658,
+      "bytes": 1581124,
+      "draw_calls": 6
+    },
+    {
+      "id": "-1_0",
+      "position": [
+        -500,
+        0,
+        0
+      ],
+      "bounds": [
+        -500,
+        0,
+        0,
+        500
+      ],
+      "url": "models/minas/8653176ff78f/-1_0.glb",
+      "lod_url": "models/minas/8653176ff78f/-1_0.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-1_0.json",
+      "buildings": 1034,
+      "lod": 0,
+      "triangles": 39535,
+      "bytes": 2087744,
+      "draw_calls": 6
+    },
+    {
+      "id": "0_0",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "bounds": [
+        0,
+        0,
+        500,
+        500
+      ],
+      "url": "models/minas/8653176ff78f/0_0.glb",
+      "lod_url": "models/minas/8653176ff78f/0_0.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/0_0.json",
+      "buildings": 1022,
+      "lod": 0,
+      "triangles": 39134,
+      "bytes": 2075908,
+      "draw_calls": 6
+    },
+    {
+      "id": "1_0",
+      "position": [
+        500,
+        0,
+        0
+      ],
+      "bounds": [
+        500,
+        0,
+        1000,
+        500
+      ],
+      "url": "models/minas/8653176ff78f/1_0.glb",
+      "lod_url": "models/minas/8653176ff78f/1_0.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/1_0.json",
+      "buildings": 901,
+      "lod": 0,
+      "triangles": 38103,
+      "bytes": 1940652,
+      "draw_calls": 6
+    },
+    {
+      "id": "2_0",
+      "position": [
+        1000,
+        0,
+        0
+      ],
+      "bounds": [
+        1000,
+        0,
+        1500,
+        500
+      ],
+      "url": "models/minas/8653176ff78f/2_0.glb",
+      "lod_url": "models/minas/8653176ff78f/2_0.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/2_0.json",
+      "buildings": 589,
+      "lod": 0,
+      "triangles": 29577,
+      "bytes": 1397996,
+      "draw_calls": 6
+    },
+    {
+      "id": "3_0",
+      "position": [
+        1500,
+        0,
+        0
+      ],
+      "bounds": [
+        1500,
+        0,
+        2000,
+        500
+      ],
+      "url": "models/minas/8653176ff78f/3_0.glb",
+      "lod_url": "models/minas/8653176ff78f/3_0.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/3_0.json",
+      "buildings": 67,
+      "lod": 0,
+      "triangles": 9860,
+      "bytes": 341000,
+      "draw_calls": 6
+    },
+    {
+      "id": "4_0",
+      "position": [
+        2000,
+        0,
+        0
+      ],
+      "bounds": [
+        2000,
+        0,
+        2500,
+        500
+      ],
+      "url": "models/minas/8653176ff78f/4_0.glb",
+      "lod_url": "models/minas/8653176ff78f/4_0.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/4_0.json",
+      "buildings": 1,
+      "lod": 0,
+      "triangles": 6552,
+      "bytes": 184168,
+      "draw_calls": 6
+    },
+    {
+      "id": "5_0",
+      "position": [
+        2500,
+        0,
+        0
+      ],
+      "bounds": [
+        2500,
+        0,
+        3000,
+        500
+      ],
+      "url": "models/minas/8653176ff78f/5_0.glb",
+      "lod_url": "models/minas/8653176ff78f/5_0.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/5_0.json",
+      "buildings": 1,
+      "lod": 0,
+      "triangles": 445,
+      "bytes": 15072,
+      "draw_calls": 2
+    },
+    {
+      "id": "-12_1",
+      "position": [
+        -6000,
+        0,
+        500
+      ],
+      "bounds": [
+        -6000,
+        500,
+        -5500,
+        1000
+      ],
+      "url": "models/minas/8653176ff78f/-12_1.glb",
+      "lod_url": "models/minas/8653176ff78f/-12_1.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-12_1.json",
+      "buildings": 0,
+      "lod": 0,
+      "triangles": 3169,
+      "bytes": 90680,
+      "draw_calls": 4
+    },
+    {
+      "id": "-11_1",
+      "position": [
+        -5500,
+        0,
+        500
+      ],
+      "bounds": [
+        -5500,
+        500,
+        -5000,
+        1000
+      ],
+      "url": "models/minas/8653176ff78f/-11_1.glb",
+      "lod_url": "models/minas/8653176ff78f/-11_1.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-11_1.json",
+      "buildings": 0,
+      "lod": 0,
+      "triangles": 6005,
+      "bytes": 162080,
+      "draw_calls": 4
+    },
+    {
+      "id": "-10_1",
+      "position": [
+        -5000,
+        0,
+        500
+      ],
+      "bounds": [
+        -5000,
+        500,
+        -4500,
+        1000
+      ],
+      "url": "models/minas/8653176ff78f/-10_1.glb",
+      "lod_url": "models/minas/8653176ff78f/-10_1.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-10_1.json",
+      "buildings": 0,
+      "lod": 0,
+      "triangles": 5000,
+      "bytes": 123608,
+      "draw_calls": 1
+    },
+    {
+      "id": "-9_1",
+      "position": [
+        -4500,
+        0,
+        500
+      ],
+      "bounds": [
+        -4500,
+        500,
+        -4000,
+        1000
+      ],
+      "url": "models/minas/8653176ff78f/-9_1.glb",
+      "lod_url": "models/minas/8653176ff78f/-9_1.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-9_1.json",
+      "buildings": 8,
+      "lod": 0,
+      "triangles": 8896,
+      "bytes": 271456,
+      "draw_calls": 5
+    },
+    {
+      "id": "-8_1",
+      "position": [
+        -4000,
+        0,
+        500
+      ],
+      "bounds": [
+        -4000,
+        500,
+        -3500,
+        1000
+      ],
+      "url": "models/minas/8653176ff78f/-8_1.glb",
+      "lod_url": "models/minas/8653176ff78f/-8_1.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-8_1.json",
+      "buildings": 6,
+      "lod": 0,
+      "triangles": 6782,
+      "bytes": 194664,
+      "draw_calls": 5
+    },
+    {
+      "id": "-7_1",
+      "position": [
+        -3500,
+        0,
+        500
+      ],
+      "bounds": [
+        -3500,
+        500,
+        -3000,
+        1000
+      ],
+      "url": "models/minas/8653176ff78f/-7_1.glb",
+      "lod_url": "models/minas/8653176ff78f/-7_1.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-7_1.json",
+      "buildings": 10,
+      "lod": 0,
+      "triangles": 8495,
+      "bytes": 260384,
+      "draw_calls": 5
+    },
+    {
+      "id": "-6_1",
+      "position": [
+        -3000,
+        0,
+        500
+      ],
+      "bounds": [
+        -3000,
+        500,
+        -2500,
+        1000
+      ],
+      "url": "models/minas/8653176ff78f/-6_1.glb",
+      "lod_url": "models/minas/8653176ff78f/-6_1.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-6_1.json",
+      "buildings": 276,
+      "lod": 0,
+      "triangles": 18470,
+      "bytes": 783996,
+      "draw_calls": 5
+    },
+    {
+      "id": "-5_1",
+      "position": [
+        -2500,
+        0,
+        500
+      ],
+      "bounds": [
+        -2500,
+        500,
+        -2000,
+        1000
+      ],
+      "url": "models/minas/8653176ff78f/-5_1.glb",
+      "lod_url": "models/minas/8653176ff78f/-5_1.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-5_1.json",
+      "buildings": 401,
+      "lod": 0,
+      "triangles": 23102,
+      "bytes": 1036024,
+      "draw_calls": 5
+    },
+    {
+      "id": "-4_1",
+      "position": [
+        -2000,
+        0,
+        500
+      ],
+      "bounds": [
+        -2000,
+        500,
+        -1500,
+        1000
+      ],
+      "url": "models/minas/8653176ff78f/-4_1.glb",
+      "lod_url": "models/minas/8653176ff78f/-4_1.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-4_1.json",
+      "buildings": 248,
+      "lod": 0,
+      "triangles": 16014,
+      "bytes": 688128,
+      "draw_calls": 5
+    },
+    {
+      "id": "-3_1",
+      "position": [
+        -1500,
+        0,
+        500
+      ],
+      "bounds": [
+        -1500,
+        500,
+        -1000,
+        1000
+      ],
+      "url": "models/minas/8653176ff78f/-3_1.glb",
+      "lod_url": "models/minas/8653176ff78f/-3_1.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-3_1.json",
+      "buildings": 147,
+      "lod": 0,
+      "triangles": 10331,
+      "bytes": 418488,
+      "draw_calls": 5
+    },
+    {
+      "id": "-2_1",
+      "position": [
+        -1000,
+        0,
+        500
+      ],
+      "bounds": [
+        -1000,
+        500,
+        -500,
+        1000
+      ],
+      "url": "models/minas/8653176ff78f/-2_1.glb",
+      "lod_url": "models/minas/8653176ff78f/-2_1.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-2_1.json",
+      "buildings": 17,
+      "lod": 0,
+      "triangles": 9840,
+      "bytes": 308848,
+      "draw_calls": 6
+    },
+    {
+      "id": "-1_1",
+      "position": [
+        -500,
+        0,
+        500
+      ],
+      "bounds": [
+        -500,
+        500,
+        0,
+        1000
+      ],
+      "url": "models/minas/8653176ff78f/-1_1.glb",
+      "lod_url": "models/minas/8653176ff78f/-1_1.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-1_1.json",
+      "buildings": 201,
+      "lod": 0,
+      "triangles": 15135,
+      "bytes": 635024,
+      "draw_calls": 6
+    },
+    {
+      "id": "0_1",
+      "position": [
+        0,
+        0,
+        500
+      ],
+      "bounds": [
+        0,
+        500,
+        500,
+        1000
+      ],
+      "url": "models/minas/8653176ff78f/0_1.glb",
+      "lod_url": "models/minas/8653176ff78f/0_1.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/0_1.json",
+      "buildings": 428,
+      "lod": 0,
+      "triangles": 24697,
+      "bytes": 1133884,
+      "draw_calls": 6
+    },
+    {
+      "id": "1_1",
+      "position": [
+        500,
+        0,
+        500
+      ],
+      "bounds": [
+        500,
+        500,
+        1000,
+        1000
+      ],
+      "url": "models/minas/8653176ff78f/1_1.glb",
+      "lod_url": "models/minas/8653176ff78f/1_1.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/1_1.json",
+      "buildings": 433,
+      "lod": 0,
+      "triangles": 24447,
+      "bytes": 1113908,
+      "draw_calls": 6
+    },
+    {
+      "id": "2_1",
+      "position": [
+        1000,
+        0,
+        500
+      ],
+      "bounds": [
+        1000,
+        500,
+        1500,
+        1000
+      ],
+      "url": "models/minas/8653176ff78f/2_1.glb",
+      "lod_url": "models/minas/8653176ff78f/2_1.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/2_1.json",
+      "buildings": 258,
+      "lod": 0,
+      "triangles": 14607,
+      "bytes": 636456,
+      "draw_calls": 6
+    },
+    {
+      "id": "3_1",
+      "position": [
+        1500,
+        0,
+        500
+      ],
+      "bounds": [
+        1500,
+        500,
+        2000,
+        1000
+      ],
+      "url": "models/minas/8653176ff78f/3_1.glb",
+      "lod_url": "models/minas/8653176ff78f/3_1.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/3_1.json",
+      "buildings": 35,
+      "lod": 0,
+      "triangles": 7089,
+      "bytes": 227008,
+      "draw_calls": 5
+    },
+    {
+      "id": "4_1",
+      "position": [
+        2000,
+        0,
+        500
+      ],
+      "bounds": [
+        2000,
+        500,
+        2500,
+        1000
+      ],
+      "url": "models/minas/8653176ff78f/4_1.glb",
+      "lod_url": "models/minas/8653176ff78f/4_1.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/4_1.json",
+      "buildings": 0,
+      "lod": 0,
+      "triangles": 8295,
+      "bytes": 243560,
+      "draw_calls": 4
+    },
+    {
+      "id": "5_1",
+      "position": [
+        2500,
+        0,
+        500
+      ],
+      "bounds": [
+        2500,
+        500,
+        3000,
+        1000
+      ],
+      "url": "models/minas/8653176ff78f/5_1.glb",
+      "lod_url": "models/minas/8653176ff78f/5_1.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/5_1.json",
+      "buildings": 3,
+      "lod": 0,
+      "triangles": 825,
+      "bytes": 33792,
+      "draw_calls": 5
+    },
+    {
+      "id": "-14_2",
+      "position": [
+        -7000,
+        0,
+        1000
+      ],
+      "bounds": [
+        -7000,
+        1000,
+        -6500,
+        1500
+      ],
+      "url": "models/minas/8653176ff78f/-14_2.glb",
+      "lod_url": "models/minas/8653176ff78f/-14_2.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-14_2.json",
+      "buildings": 0,
+      "lod": 0,
+      "triangles": 1691,
+      "bytes": 53308,
+      "draw_calls": 4
+    },
+    {
+      "id": "-13_2",
+      "position": [
+        -6500,
+        0,
+        1000
+      ],
+      "bounds": [
+        -6500,
+        1000,
+        -6000,
+        1500
+      ],
+      "url": "models/minas/8653176ff78f/-13_2.glb",
+      "lod_url": "models/minas/8653176ff78f/-13_2.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-13_2.json",
+      "buildings": 1,
+      "lod": 0,
+      "triangles": 3937,
+      "bytes": 111984,
+      "draw_calls": 5
+    },
+    {
+      "id": "-12_2",
+      "position": [
+        -6000,
+        0,
+        1000
+      ],
+      "bounds": [
+        -6000,
+        1000,
+        -5500,
+        1500
+      ],
+      "url": "models/minas/8653176ff78f/-12_2.glb",
+      "lod_url": "models/minas/8653176ff78f/-12_2.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-12_2.json",
+      "buildings": 0,
+      "lod": 0,
+      "triangles": 4880,
+      "bytes": 134040,
+      "draw_calls": 4
+    },
+    {
+      "id": "-11_2",
+      "position": [
+        -5500,
+        0,
+        1000
+      ],
+      "bounds": [
+        -5500,
+        1000,
+        -5000,
+        1500
+      ],
+      "url": "models/minas/8653176ff78f/-11_2.glb",
+      "lod_url": "models/minas/8653176ff78f/-11_2.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-11_2.json",
+      "buildings": 1,
+      "lod": 0,
+      "triangles": 5012,
+      "bytes": 125608,
+      "draw_calls": 2
+    },
+    {
+      "id": "-10_2",
+      "position": [
+        -5000,
+        0,
+        1000
+      ],
+      "bounds": [
+        -5000,
+        1000,
+        -4500,
+        1500
+      ],
+      "url": "models/minas/8653176ff78f/-10_2.glb",
+      "lod_url": "models/minas/8653176ff78f/-10_2.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-10_2.json",
+      "buildings": 2,
+      "lod": 0,
+      "triangles": 5024,
+      "bytes": 126616,
+      "draw_calls": 2
+    },
+    {
+      "id": "-9_2",
+      "position": [
+        -4500,
+        0,
+        1000
+      ],
+      "bounds": [
+        -4500,
+        1000,
+        -4000,
+        1500
+      ],
+      "url": "models/minas/8653176ff78f/-9_2.glb",
+      "lod_url": "models/minas/8653176ff78f/-9_2.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-9_2.json",
+      "buildings": 38,
+      "lod": 0,
+      "triangles": 8302,
+      "bytes": 270928,
+      "draw_calls": 5
+    },
+    {
+      "id": "-8_2",
+      "position": [
+        -4000,
+        0,
+        1000
+      ],
+      "bounds": [
+        -4000,
+        1000,
+        -3500,
+        1500
+      ],
+      "url": "models/minas/8653176ff78f/-8_2.glb",
+      "lod_url": "models/minas/8653176ff78f/-8_2.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-8_2.json",
+      "buildings": 135,
+      "lod": 0,
+      "triangles": 13441,
+      "bytes": 514896,
+      "draw_calls": 5
+    },
+    {
+      "id": "-7_2",
+      "position": [
+        -3500,
+        0,
+        1000
+      ],
+      "bounds": [
+        -3500,
+        1000,
+        -3000,
+        1500
+      ],
+      "url": "models/minas/8653176ff78f/-7_2.glb",
+      "lod_url": "models/minas/8653176ff78f/-7_2.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-7_2.json",
+      "buildings": 16,
+      "lod": 0,
+      "triangles": 10200,
+      "bytes": 321816,
+      "draw_calls": 5
+    },
+    {
+      "id": "-6_2",
+      "position": [
+        -3000,
+        0,
+        1000
+      ],
+      "bounds": [
+        -3000,
+        1000,
+        -2500,
+        1500
+      ],
+      "url": "models/minas/8653176ff78f/-6_2.glb",
+      "lod_url": "models/minas/8653176ff78f/-6_2.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-6_2.json",
+      "buildings": 11,
+      "lod": 0,
+      "triangles": 3233,
+      "bytes": 100324,
+      "draw_calls": 5
+    },
+    {
+      "id": "-5_2",
+      "position": [
+        -2500,
+        0,
+        1000
+      ],
+      "bounds": [
+        -2500,
+        1000,
+        -2000,
+        1500
+      ],
+      "url": "models/minas/8653176ff78f/-5_2.glb",
+      "lod_url": "models/minas/8653176ff78f/-5_2.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-5_2.json",
+      "buildings": 5,
+      "lod": 0,
+      "triangles": 3190,
+      "bytes": 93488,
+      "draw_calls": 5
+    },
+    {
+      "id": "-4_2",
+      "position": [
+        -2000,
+        0,
+        1000
+      ],
+      "bounds": [
+        -2000,
+        1000,
+        -1500,
+        1500
+      ],
+      "url": "models/minas/8653176ff78f/-4_2.glb",
+      "lod_url": "models/minas/8653176ff78f/-4_2.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-4_2.json",
+      "buildings": 2,
+      "lod": 0,
+      "triangles": 2705,
+      "bytes": 70628,
+      "draw_calls": 2
+    },
+    {
+      "id": "-3_2",
+      "position": [
+        -1500,
+        0,
+        1000
+      ],
+      "bounds": [
+        -1500,
+        1000,
+        -1000,
+        1500
+      ],
+      "url": "models/minas/8653176ff78f/-3_2.glb",
+      "lod_url": "models/minas/8653176ff78f/-3_2.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-3_2.json",
+      "buildings": 0,
+      "lod": 0,
+      "triangles": 2765,
+      "bytes": 69668,
+      "draw_calls": 1
+    },
+    {
+      "id": "-2_2",
+      "position": [
+        -1000,
+        0,
+        1000
+      ],
+      "bounds": [
+        -1000,
+        1000,
+        -500,
+        1500
+      ],
+      "url": "models/minas/8653176ff78f/-2_2.glb",
+      "lod_url": "models/minas/8653176ff78f/-2_2.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-2_2.json",
+      "buildings": 0,
+      "lod": 0,
+      "triangles": 2849,
+      "bytes": 71708,
+      "draw_calls": 1
+    },
+    {
+      "id": "-1_2",
+      "position": [
+        -500,
+        0,
+        1000
+      ],
+      "bounds": [
+        -500,
+        1000,
+        0,
+        1500
+      ],
+      "url": "models/minas/8653176ff78f/-1_2.glb",
+      "lod_url": "models/minas/8653176ff78f/-1_2.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-1_2.json",
+      "buildings": 0,
+      "lod": 0,
+      "triangles": 5252,
+      "bytes": 149432,
+      "draw_calls": 5
+    },
+    {
+      "id": "0_2",
+      "position": [
+        0,
+        0,
+        1000
+      ],
+      "bounds": [
+        0,
+        1000,
+        500,
+        1500
+      ],
+      "url": "models/minas/8653176ff78f/0_2.glb",
+      "lod_url": "models/minas/8653176ff78f/0_2.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/0_2.json",
+      "buildings": 3,
+      "lod": 0,
+      "triangles": 9935,
+      "bytes": 305552,
+      "draw_calls": 6
+    },
+    {
+      "id": "1_2",
+      "position": [
+        500,
+        0,
+        1000
+      ],
+      "bounds": [
+        500,
+        1000,
+        1000,
+        1500
+      ],
+      "url": "models/minas/8653176ff78f/1_2.glb",
+      "lod_url": "models/minas/8653176ff78f/1_2.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/1_2.json",
+      "buildings": 52,
+      "lod": 0,
+      "triangles": 7117,
+      "bytes": 238016,
+      "draw_calls": 5
+    },
+    {
+      "id": "2_2",
+      "position": [
+        1000,
+        0,
+        1000
+      ],
+      "bounds": [
+        1000,
+        1000,
+        1500,
+        1500
+      ],
+      "url": "models/minas/8653176ff78f/2_2.glb",
+      "lod_url": "models/minas/8653176ff78f/2_2.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/2_2.json",
+      "buildings": 27,
+      "lod": 0,
+      "triangles": 8512,
+      "bytes": 263004,
+      "draw_calls": 6
+    },
+    {
+      "id": "3_2",
+      "position": [
+        1500,
+        0,
+        1000
+      ],
+      "bounds": [
+        1500,
+        1000,
+        2000,
+        1500
+      ],
+      "url": "models/minas/8653176ff78f/3_2.glb",
+      "lod_url": "models/minas/8653176ff78f/3_2.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/3_2.json",
+      "buildings": 7,
+      "lod": 0,
+      "triangles": 5966,
+      "bytes": 182184,
+      "draw_calls": 6
+    },
+    {
+      "id": "4_2",
+      "position": [
+        2000,
+        0,
+        1000
+      ],
+      "bounds": [
+        2000,
+        1000,
+        2500,
+        1500
+      ],
+      "url": "models/minas/8653176ff78f/4_2.glb",
+      "lod_url": "models/minas/8653176ff78f/4_2.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/4_2.json",
+      "buildings": 0,
+      "lod": 0,
+      "triangles": 3377,
+      "bytes": 84424,
+      "draw_calls": 1
+    },
+    {
+      "id": "5_2",
+      "position": [
+        2500,
+        0,
+        1000
+      ],
+      "bounds": [
+        2500,
+        1000,
+        3000,
+        1500
+      ],
+      "url": "models/minas/8653176ff78f/5_2.glb",
+      "lod_url": "models/minas/8653176ff78f/5_2.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/5_2.json",
+      "buildings": 0,
+      "lod": 0,
+      "triangles": 190,
+      "bytes": 6712,
+      "draw_calls": 1
+    },
+    {
+      "id": "-14_3",
+      "position": [
+        -7000,
+        0,
+        1500
+      ],
+      "bounds": [
+        -7000,
+        1500,
+        -6500,
+        2000
+      ],
+      "url": "models/minas/8653176ff78f/-14_3.glb",
+      "lod_url": "models/minas/8653176ff78f/-14_3.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-14_3.json",
+      "buildings": 2,
+      "lod": 0,
+      "triangles": 4488,
+      "bytes": 146992,
+      "draw_calls": 5
+    },
+    {
+      "id": "-13_3",
+      "position": [
+        -6500,
+        0,
+        1500
+      ],
+      "bounds": [
+        -6500,
+        1500,
+        -6000,
+        2000
+      ],
+      "url": "models/minas/8653176ff78f/-13_3.glb",
+      "lod_url": "models/minas/8653176ff78f/-13_3.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-13_3.json",
+      "buildings": 109,
+      "lod": 0,
+      "triangles": 16997,
+      "bytes": 622396,
+      "draw_calls": 5
+    },
+    {
+      "id": "-12_3",
+      "position": [
+        -6000,
+        0,
+        1500
+      ],
+      "bounds": [
+        -6000,
+        1500,
+        -5500,
+        2000
+      ],
+      "url": "models/minas/8653176ff78f/-12_3.glb",
+      "lod_url": "models/minas/8653176ff78f/-12_3.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-12_3.json",
+      "buildings": 0,
+      "lod": 0,
+      "triangles": 5067,
+      "bytes": 129100,
+      "draw_calls": 4
+    },
+    {
+      "id": "-11_3",
+      "position": [
+        -5500,
+        0,
+        1500
+      ],
+      "bounds": [
+        -5500,
+        1500,
+        -5000,
+        2000
+      ],
+      "url": "models/minas/8653176ff78f/-11_3.glb",
+      "lod_url": "models/minas/8653176ff78f/-11_3.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-11_3.json",
+      "buildings": 7,
+      "lod": 0,
+      "triangles": 6003,
+      "bytes": 164556,
+      "draw_calls": 6
+    },
+    {
+      "id": "-10_3",
+      "position": [
+        -5000,
+        0,
+        1500
+      ],
+      "bounds": [
+        -5000,
+        1500,
+        -4500,
+        2000
+      ],
+      "url": "models/minas/8653176ff78f/-10_3.glb",
+      "lod_url": "models/minas/8653176ff78f/-10_3.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-10_3.json",
+      "buildings": 16,
+      "lod": 0,
+      "triangles": 9851,
+      "bytes": 303212,
+      "draw_calls": 6
+    },
+    {
+      "id": "-9_3",
+      "position": [
+        -4500,
+        0,
+        1500
+      ],
+      "bounds": [
+        -4500,
+        1500,
+        -4000,
+        2000
+      ],
+      "url": "models/minas/8653176ff78f/-9_3.glb",
+      "lod_url": "models/minas/8653176ff78f/-9_3.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-9_3.json",
+      "buildings": 19,
+      "lod": 0,
+      "triangles": 7590,
+      "bytes": 230308,
+      "draw_calls": 5
+    },
+    {
+      "id": "-8_3",
+      "position": [
+        -4000,
+        0,
+        1500
+      ],
+      "bounds": [
+        -4000,
+        1500,
+        -3500,
+        2000
+      ],
+      "url": "models/minas/8653176ff78f/-8_3.glb",
+      "lod_url": "models/minas/8653176ff78f/-8_3.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-8_3.json",
+      "buildings": 31,
+      "lod": 0,
+      "triangles": 7015,
+      "bytes": 221956,
+      "draw_calls": 5
+    },
+    {
+      "id": "-7_3",
+      "position": [
+        -3500,
+        0,
+        1500
+      ],
+      "bounds": [
+        -3500,
+        1500,
+        -3000,
+        2000
+      ],
+      "url": "models/minas/8653176ff78f/-7_3.glb",
+      "lod_url": "models/minas/8653176ff78f/-7_3.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-7_3.json",
+      "buildings": 0,
+      "lod": 0,
+      "triangles": 6578,
+      "bytes": 182656,
+      "draw_calls": 4
+    },
+    {
+      "id": "-6_3",
+      "position": [
+        -3000,
+        0,
+        1500
+      ],
+      "bounds": [
+        -3000,
+        1500,
+        -2500,
+        2000
+      ],
+      "url": "models/minas/8653176ff78f/-6_3.glb",
+      "lod_url": "models/minas/8653176ff78f/-6_3.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-6_3.json",
+      "buildings": 0,
+      "lod": 0,
+      "triangles": 40,
+      "bytes": 5780,
+      "draw_calls": 4
+    },
+    {
+      "id": "-1_3",
+      "position": [
+        -500,
+        0,
+        1500
+      ],
+      "bounds": [
+        -500,
+        1500,
+        0,
+        2000
+      ],
+      "url": "models/minas/8653176ff78f/-1_3.glb",
+      "lod_url": "models/minas/8653176ff78f/-1_3.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-1_3.json",
+      "buildings": 0,
+      "lod": 0,
+      "triangles": 2417,
+      "bytes": 61200,
+      "draw_calls": 1
+    },
+    {
+      "id": "0_3",
+      "position": [
+        0,
+        0,
+        1500
+      ],
+      "bounds": [
+        0,
+        1500,
+        500,
+        2000
+      ],
+      "url": "models/minas/8653176ff78f/0_3.glb",
+      "lod_url": "models/minas/8653176ff78f/0_3.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/0_3.json",
+      "buildings": 14,
+      "lod": 0,
+      "triangles": 10889,
+      "bytes": 350304,
+      "draw_calls": 6
+    },
+    {
+      "id": "1_3",
+      "position": [
+        500,
+        0,
+        1500
+      ],
+      "bounds": [
+        500,
+        1500,
+        1000,
+        2000
+      ],
+      "url": "models/minas/8653176ff78f/1_3.glb",
+      "lod_url": "models/minas/8653176ff78f/1_3.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/1_3.json",
+      "buildings": 35,
+      "lod": 0,
+      "triangles": 8657,
+      "bytes": 280452,
+      "draw_calls": 6
+    },
+    {
+      "id": "2_3",
+      "position": [
+        1000,
+        0,
+        1500
+      ],
+      "bounds": [
+        1000,
+        1500,
+        1500,
+        2000
+      ],
+      "url": "models/minas/8653176ff78f/2_3.glb",
+      "lod_url": "models/minas/8653176ff78f/2_3.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/2_3.json",
+      "buildings": 22,
+      "lod": 0,
+      "triangles": 7317,
+      "bytes": 222736,
+      "draw_calls": 6
+    },
+    {
+      "id": "3_3",
+      "position": [
+        1500,
+        0,
+        1500
+      ],
+      "bounds": [
+        1500,
+        1500,
+        2000,
+        2000
+      ],
+      "url": "models/minas/8653176ff78f/3_3.glb",
+      "lod_url": "models/minas/8653176ff78f/3_3.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/3_3.json",
+      "buildings": 0,
+      "lod": 0,
+      "triangles": 1108,
+      "bytes": 30980,
+      "draw_calls": 2
+    },
+    {
+      "id": "-14_4",
+      "position": [
+        -7000,
+        0,
+        2000
+      ],
+      "bounds": [
+        -7000,
+        2000,
+        -6500,
+        2500
+      ],
+      "url": "models/minas/8653176ff78f/-14_4.glb",
+      "lod_url": "models/minas/8653176ff78f/-14_4.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-14_4.json",
+      "buildings": 0,
+      "lod": 0,
+      "triangles": 2430,
+      "bytes": 70492,
+      "draw_calls": 4
+    },
+    {
+      "id": "-13_4",
+      "position": [
+        -6500,
+        0,
+        2000
+      ],
+      "bounds": [
+        -6500,
+        2000,
+        -6000,
+        2500
+      ],
+      "url": "models/minas/8653176ff78f/-13_4.glb",
+      "lod_url": "models/minas/8653176ff78f/-13_4.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-13_4.json",
+      "buildings": 6,
+      "lod": 0,
+      "triangles": 8298,
+      "bytes": 248376,
+      "draw_calls": 5
+    },
+    {
+      "id": "-12_4",
+      "position": [
+        -6000,
+        0,
+        2000
+      ],
+      "bounds": [
+        -6000,
+        2000,
+        -5500,
+        2500
+      ],
+      "url": "models/minas/8653176ff78f/-12_4.glb",
+      "lod_url": "models/minas/8653176ff78f/-12_4.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-12_4.json",
+      "buildings": 72,
+      "lod": 0,
+      "triangles": 16918,
+      "bytes": 595420,
+      "draw_calls": 5
+    },
+    {
+      "id": "-11_4",
+      "position": [
+        -5500,
+        0,
+        2000
+      ],
+      "bounds": [
+        -5500,
+        2000,
+        -5000,
+        2500
+      ],
+      "url": "models/minas/8653176ff78f/-11_4.glb",
+      "lod_url": "models/minas/8653176ff78f/-11_4.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-11_4.json",
+      "buildings": 125,
+      "lod": 0,
+      "triangles": 17802,
+      "bytes": 662784,
+      "draw_calls": 6
+    },
+    {
+      "id": "-10_4",
+      "position": [
+        -5000,
+        0,
+        2000
+      ],
+      "bounds": [
+        -5000,
+        2000,
+        -4500,
+        2500
+      ],
+      "url": "models/minas/8653176ff78f/-10_4.glb",
+      "lod_url": "models/minas/8653176ff78f/-10_4.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-10_4.json",
+      "buildings": 12,
+      "lod": 0,
+      "triangles": 5889,
+      "bytes": 203224,
+      "draw_calls": 6
+    },
+    {
+      "id": "-9_4",
+      "position": [
+        -4500,
+        0,
+        2000
+      ],
+      "bounds": [
+        -4500,
+        2000,
+        -4000,
+        2500
+      ],
+      "url": "models/minas/8653176ff78f/-9_4.glb",
+      "lod_url": "models/minas/8653176ff78f/-9_4.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-9_4.json",
+      "buildings": 0,
+      "lod": 0,
+      "triangles": 575,
+      "bytes": 16588,
+      "draw_calls": 1
+    },
+    {
+      "id": "-8_4",
+      "position": [
+        -4000,
+        0,
+        2000
+      ],
+      "bounds": [
+        -4000,
+        2000,
+        -3500,
+        2500
+      ],
+      "url": "models/minas/8653176ff78f/-8_4.glb",
+      "lod_url": "models/minas/8653176ff78f/-8_4.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-8_4.json",
+      "buildings": 0,
+      "lod": 0,
+      "triangles": 657,
+      "bytes": 18564,
+      "draw_calls": 1
+    },
+    {
+      "id": "-7_4",
+      "position": [
+        -3500,
+        0,
+        2000
+      ],
+      "bounds": [
+        -3500,
+        2000,
+        -3000,
+        2500
+      ],
+      "url": "models/minas/8653176ff78f/-7_4.glb",
+      "lod_url": "models/minas/8653176ff78f/-7_4.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-7_4.json",
+      "buildings": 0,
+      "lod": 0,
+      "triangles": 731,
+      "bytes": 20436,
+      "draw_calls": 1
+    },
+    {
+      "id": "-1_4",
+      "position": [
+        -500,
+        0,
+        2000
+      ],
+      "bounds": [
+        -500,
+        2000,
+        0,
+        2500
+      ],
+      "url": "models/minas/8653176ff78f/-1_4.glb",
+      "lod_url": "models/minas/8653176ff78f/-1_4.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-1_4.json",
+      "buildings": 0,
+      "lod": 0,
+      "triangles": 2507,
+      "bytes": 63284,
+      "draw_calls": 1
+    },
+    {
+      "id": "0_4",
+      "position": [
+        0,
+        0,
+        2000
+      ],
+      "bounds": [
+        0,
+        2000,
+        500,
+        2500
+      ],
+      "url": "models/minas/8653176ff78f/0_4.glb",
+      "lod_url": "models/minas/8653176ff78f/0_4.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/0_4.json",
+      "buildings": 18,
+      "lod": 0,
+      "triangles": 6227,
+      "bytes": 183220,
+      "draw_calls": 5
+    },
+    {
+      "id": "1_4",
+      "position": [
+        500,
+        0,
+        2000
+      ],
+      "bounds": [
+        500,
+        2000,
+        1000,
+        2500
+      ],
+      "url": "models/minas/8653176ff78f/1_4.glb",
+      "lod_url": "models/minas/8653176ff78f/1_4.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/1_4.json",
+      "buildings": 42,
+      "lod": 0,
+      "triangles": 7874,
+      "bytes": 283496,
+      "draw_calls": 5
+    },
+    {
+      "id": "2_4",
+      "position": [
+        1000,
+        0,
+        2000
+      ],
+      "bounds": [
+        1000,
+        2000,
+        1500,
+        2500
+      ],
+      "url": "models/minas/8653176ff78f/2_4.glb",
+      "lod_url": "models/minas/8653176ff78f/2_4.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/2_4.json",
+      "buildings": 0,
+      "lod": 0,
+      "triangles": 2222,
+      "bytes": 59224,
+      "draw_calls": 2
+    },
+    {
+      "id": "3_4",
+      "position": [
+        1500,
+        0,
+        2000
+      ],
+      "bounds": [
+        1500,
+        2000,
+        2000,
+        2500
+      ],
+      "url": "models/minas/8653176ff78f/3_4.glb",
+      "lod_url": "models/minas/8653176ff78f/3_4.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/3_4.json",
+      "buildings": 0,
+      "lod": 0,
+      "triangles": 462,
+      "bytes": 14656,
+      "draw_calls": 2
+    },
+    {
+      "id": "-14_5",
+      "position": [
+        -7000,
+        0,
+        2500
+      ],
+      "bounds": [
+        -7000,
+        2500,
+        -6500,
+        3000
+      ],
+      "url": "models/minas/8653176ff78f/-14_5.glb",
+      "lod_url": "models/minas/8653176ff78f/-14_5.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-14_5.json",
+      "buildings": 0,
+      "lod": 0,
+      "triangles": 1362,
+      "bytes": 35432,
+      "draw_calls": 1
+    },
+    {
+      "id": "-13_5",
+      "position": [
+        -6500,
+        0,
+        2500
+      ],
+      "bounds": [
+        -6500,
+        2500,
+        -6000,
+        3000
+      ],
+      "url": "models/minas/8653176ff78f/-13_5.glb",
+      "lod_url": "models/minas/8653176ff78f/-13_5.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-13_5.json",
+      "buildings": 3,
+      "lod": 0,
+      "triangles": 3592,
+      "bytes": 92868,
+      "draw_calls": 2
+    },
+    {
+      "id": "-12_5",
+      "position": [
+        -6000,
+        0,
+        2500
+      ],
+      "bounds": [
+        -6000,
+        2500,
+        -5500,
+        3000
+      ],
+      "url": "models/minas/8653176ff78f/-12_5.glb",
+      "lod_url": "models/minas/8653176ff78f/-12_5.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-12_5.json",
+      "buildings": 0,
+      "lod": 0,
+      "triangles": 3636,
+      "bytes": 90800,
+      "draw_calls": 1
+    },
+    {
+      "id": "-11_5",
+      "position": [
+        -5500,
+        0,
+        2500
+      ],
+      "bounds": [
+        -5500,
+        2500,
+        -5000,
+        3000
+      ],
+      "url": "models/minas/8653176ff78f/-11_5.glb",
+      "lod_url": "models/minas/8653176ff78f/-11_5.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-11_5.json",
+      "buildings": 11,
+      "lod": 0,
+      "triangles": 5050,
+      "bytes": 151448,
+      "draw_calls": 5
+    },
+    {
+      "id": "-10_5",
+      "position": [
+        -5000,
+        0,
+        2500
+      ],
+      "bounds": [
+        -5000,
+        2500,
+        -4500,
+        3000
+      ],
+      "url": "models/minas/8653176ff78f/-10_5.glb",
+      "lod_url": "models/minas/8653176ff78f/-10_5.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-10_5.json",
+      "buildings": 0,
+      "lod": 0,
+      "triangles": 1240,
+      "bytes": 37260,
+      "draw_calls": 4
+    },
+    {
+      "id": "-1_5",
+      "position": [
+        -500,
+        0,
+        2500
+      ],
+      "bounds": [
+        -500,
+        2500,
+        0,
+        3000
+      ],
+      "url": "models/minas/8653176ff78f/-1_5.glb",
+      "lod_url": "models/minas/8653176ff78f/-1_5.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/-1_5.json",
+      "buildings": 1,
+      "lod": 0,
+      "triangles": 2394,
+      "bytes": 62196,
+      "draw_calls": 2
+    },
+    {
+      "id": "0_5",
+      "position": [
+        0,
+        0,
+        2500
+      ],
+      "bounds": [
+        0,
+        2500,
+        500,
+        3000
+      ],
+      "url": "models/minas/8653176ff78f/0_5.glb",
+      "lod_url": "models/minas/8653176ff78f/0_5.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/0_5.json",
+      "buildings": 25,
+      "lod": 0,
+      "triangles": 7032,
+      "bytes": 222436,
+      "draw_calls": 5
+    },
+    {
+      "id": "1_5",
+      "position": [
+        500,
+        0,
+        2500
+      ],
+      "bounds": [
+        500,
+        2500,
+        1000,
+        3000
+      ],
+      "url": "models/minas/8653176ff78f/1_5.glb",
+      "lod_url": "models/minas/8653176ff78f/1_5.lod.glb",
+      "metadata_url": "metadata/minas/8653176ff78f/1_5.json",
+      "buildings": 24,
+      "lod": 0,
+      "triangles": 1920,
+      "bytes": 74964,
+      "draw_calls": 5
+    }
+  ],
+  "tile_size_m": 500,
+  "overview": {
+    "url": "models/minas/8653176ff78f/overview.glb",
+    "triangles": 637950,
+    "bytes": 38730820,
+    "draw_calls": 5
+  },
+  "orthophotos": [
+    {
+      "sheet": "G26D4O9",
+      "url": "tiles/ortho-G26D4O9.jpg",
+      "bounds_metric": [
+        661814.1685369655,
+        6194289.417590152,
+        662748.1868112794,
+        6195137.197047777
+      ],
+      "crs": "EPSG:5382",
+      "original_resolution_m": [
+        0.05000000000000118,
+        0.05000000000002073
+      ],
+      "original_dimensions": [
+        19698,
+        17973
+      ],
+      "preview_dimensions": [
+        1800,
+        1634
+      ],
+      "source": "https://visualizador.ide.uy/descargas/datos/Vuelo_Minas_2025/Ortoimagenes/Geotiff/RGB_Minas_2025_G26D4O9.tif",
+      "model_url": "models/ortho-G26D4O9.glb"
+    }
+  ],
+  "attributions": [
+    {
+      "label": "IDE Uruguay · vuelos 2025 / 2017–2018",
+      "url": "https://catalogodatos.gub.uy/dataset/ide-vuelo-fotogrametrico-minas-diciembre-2025"
+    },
+    {
+      "label": "Overture Maps · fuentes por edificio",
+      "url": "https://docs.overturemaps.org/attribution/"
+    },
+    {
+      "label": "Microsoft · Global ML Building Footprints · ODbL",
+      "url": "https://github.com/microsoft/GlobalMLBuildingFootprints"
+    },
+    {
+      "label": "Google Research · Open Buildings · CC BY 4.0",
+      "url": "https://sites.research.google/gr/open-buildings/"
+    },
+    {
+      "label": "© OpenStreetMap contributors · ODbL",
+      "url": "https://www.openstreetmap.org/copyright"
+    }
+  ],
+  "limitations": [
+    "Alturas aproximadas; MDS 2025 y MDT 2017–2018 tienen fechas diferentes.",
+    "En hojas sin MDT urbano el relieve procede de una envolvente inferior del MDS y las alturas se infieren de atributos o valores por defecto.",
+    "La ortofoto de comparación se descargó para el sector central; el resto de la maqueta usa datos de elevación y vectores.",
+    "Las manzanas se delimitan con calles y aceras modeladas a partir de OpenStreetMap. Las anchuras son aproximadas."
+  ],
+  "validation": {
+    "passed": true,
+    "checked_at": "2026-11-11T03:55:17.667491+00:00",
+    "pavement_passed": true
+  }
+}

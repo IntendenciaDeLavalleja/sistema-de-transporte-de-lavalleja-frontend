@@ -1,0 +1,67 @@
+{
+  "fingerprint": "8653176ff78f6c8f70d0e1703e719f4fee3bcbb460de6920973a8f481e9c5004",
+  "tile": {
+    "id": "-13_2",
+    "position": [
+      -6500,
+      0,
+      1000
+    ],
+    "bounds": [
+      -6500,
+      1000,
+      -6000,
+      1500
+    ],
+    "url": "models/minas/8653176ff78f/-13_2.glb",
+    "lod_url": "models/minas/8653176ff78f/-13_2.lod.glb",
+    "metadata_url": "metadata/minas/8653176ff78f/-13_2.json",
+    "buildings": 1,
+    "lod": 0,
+    "triangles": 3937,
+    "bytes": 111984,
+    "draw_calls": 5
+  },
+  "buildings": [
+    {
+      "id": "overture_e1a3680d-8e23-49b3-8ac4-175e251e6ceb_0",
+      "geometry_source": "overture",
+      "source_height": null,
+      "source_levels": null,
+      "height_m": 3.3,
+      "ground_elevation_m": 182.4,
+      "height_source": "default_estimate",
+      "height_class": "estimated",
+      "confidence": 0.2,
+      "estimated": true,
+      "terrain_source": "mds_lower_envelope_estimate_extrapolated",
+      "footprint": [
+        [
+          -6190.51,
+          1490.46
+        ],
+        [
+          -6190.65,
+          1476.97
+        ],
+        [
+          -6196.81,
+          1477.02
+        ],
+        [
+          -6196.68,
+          1490.52
+        ],
+        [
+          -6190.51,
+          1490.46
+        ]
+      ],
+      "holes": [],
+      "centroid": [
+        -6193.661507533281,
+        -1483.7436084970832
+      ]
+    }
+  ]
+}

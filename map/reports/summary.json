@@ -1,0 +1,66 @@
+{
+  "updated_at": "2026-11-11T03:55:16.425147+00:00",
+  "area": "minas",
+  "pilot_only": false,
+  "complete_requested_coverage": true,
+  "complete_city": true,
+  "sheets_processed": 47,
+  "sheets_available": 47,
+  "sheets_pending": [],
+  "grid_coverage_km2": 35.96,
+  "valid_mds_area_km2": 26.767,
+  "buildings": 25098,
+  "geometry_sources": {
+    "overture": 25098
+  },
+  "height_sources": {
+    "default_estimate": 5021,
+    "mds_minus_mdt": 20076,
+    "source_height": 1
+  },
+  "buildings_with_mds_height": 20076,
+  "buildings_with_inferred_or_default_height": 5022,
+  "terrain_sheet_sources": {
+    "ide_mdt_2017_2018": 36,
+    "mds_lower_envelope_estimate": 11
+  },
+  "sectors": 184,
+  "glb_files": 369,
+  "mds_native_files_used": 29,
+  "mds_http_overview_extractions_used": 18,
+  "working_elevation_resolution_m": 1,
+  "model_bytes": 159258648,
+  "roads_source": "OpenStreetMap / Overpass, cached raw response; widths approximated by road category.",
+  "errors": [],
+  "warnings": [],
+  "limitations": [
+    "Alturas aproximadas; MDS 2025 y MDT 2017–2018 tienen fechas diferentes.",
+    "En hojas sin MDT urbano el relieve procede de una envolvente inferior del MDS y las alturas se infieren de atributos o valores por defecto.",
+    "La ortofoto de comparación se descargó para el sector central; el resto de la maqueta usa datos de elevación y vectores.",
+    "Las manzanas se delimitan con calles y aceras modeladas a partir de OpenStreetMap. Las anchuras son aproximadas."
+  ],
+  "footprint_clearance": {
+    "area": "minas",
+    "checked_at": "2026-11-11T02:13:30.570773+00:00",
+    "fingerprint": "a7b0327971dc75ad9e4d0fa45c354e2ff80f93c3514bdeb12887854c82100a23",
+    "source_buildings": 25250,
+    "retained_buildings": 25098,
+    "blocks": 732,
+    "sidewalk_m": 1.6,
+    "additional_clearance_m": 0.4,
+    "before_overlap_m2": 36490.873,
+    "after_overlap_m2": 0.0,
+    "conflicts_before": 2996,
+    "omitted": 152,
+    "rotations_rejected_for_neighbors": 1347,
+    "clipped": 3422,
+    "aligned": 9454
+  },
+  "pavement": {
+    "passed": true,
+    "models_checked": 369,
+    "pavement_triangles_checked": 671745,
+    "min_clearance_m": 0.119444,
+    "missing_m2": 0.0
+  }
+}

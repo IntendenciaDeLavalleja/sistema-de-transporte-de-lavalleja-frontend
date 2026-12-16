@@ -1,0 +1,14 @@
+{
+  "updated_at": "2026-11-10T20:04:06.916175+00:00",
+  "area": "minas",
+  "scope": "all_47_sheets",
+  "message": "Cobertura solicitada validada",
+  "completed_tasks": 9,
+  "total_tasks": 9,
+  "percent": 100.0,
+  "pilot_percent": null,
+  "elapsed_seconds": 111.5,
+  "eta_seconds": 0,
+  "status": "complete",
+  "pilot_only": false
+}

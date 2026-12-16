@@ -1,0 +1,355 @@
+{
+  "fingerprint": "8653176ff78f6c8f70d0e1703e719f4fee3bcbb460de6920973a8f481e9c5004",
+  "tile": {
+    "id": "-9_-3",
+    "position": [
+      -4500,
+      0,
+      -1500
+    ],
+    "bounds": [
+      -4500,
+      -1500,
+      -4000,
+      -1000
+    ],
+    "url": "models/minas/8653176ff78f/-9_-3.glb",
+    "lod_url": "models/minas/8653176ff78f/-9_-3.lod.glb",
+    "metadata_url": "metadata/minas/8653176ff78f/-9_-3.json",
+    "buildings": 8,
+    "lod": 0,
+    "triangles": 3480,
+    "bytes": 104316,
+    "draw_calls": 5
+  },
+  "buildings": [
+    {
+      "id": "overture_1c1d2fd7-6463-4761-881f-033c2bc4051c_0",
+      "geometry_source": "overture",
+      "source_height": null,
+      "source_levels": null,
+      "height_m": 3.3,
+      "ground_elevation_m": 153.55,
+      "height_source": "default_estimate",
+      "height_class": "estimated",
+      "confidence": 0.2,
+      "estimated": true,
+      "terrain_source": "ide_mdt_2017_2018_extrapolated",
+      "footprint": [
+        [
+          -4116.23,
+          -1083.11
+        ],
+        [
+          -4116.53,
+          -1089.56
+        ],
+        [
+          -4121.58,
+          -1089.32
+        ],
+        [
+          -4121.27,
+          -1082.87
+        ],
+        [
+          -4116.23,
+          -1083.11
+        ]
+      ],
+      "holes": [],
+      "centroid": [
+        -4118.903617359232,
+        1086.2179312054068
+      ]
+    },
+    {
+      "id": "overture_ab1d53f6-f2e7-416c-8840-49f7580d7066_0",
+      "geometry_source": "overture",
+      "source_height": null,
+      "source_levels": null,
+      "height_m": 3.3,
+      "ground_elevation_m": 154.44,
+      "height_source": "default_estimate",
+      "height_class": "estimated",
+      "confidence": 0.2,
+      "estimated": true,
+      "terrain_source": "ide_mdt_2017_2018_extrapolated",
+      "footprint": [
+        [
+          -4036.01,
+          -1081.39
+        ],
+        [
+          -4036.03,
+          -1083.84
+        ],
+        [
+          -4042.69,
+          -1083.79
+        ],
+        [
+          -4042.67,
+          -1081.32
+        ],
+        [
+          -4036.01,
+          -1081.39
+        ]
+      ],
+      "holes": [],
+      "centroid": [
+        -4039.3497593414504,
+        1082.5830875225365
+      ]
+    },
+    {
+      "id": "overture_ee29944c-0375-42af-8c41-a1d29612ebf0_0",
+      "geometry_source": "overture",
+      "source_height": null,
+      "source_levels": null,
+      "height_m": 3.3,
+      "ground_elevation_m": 154.92,
+      "height_source": "default_estimate",
+      "height_class": "estimated",
+      "confidence": 0.2,
+      "estimated": true,
+      "terrain_source": "ide_mdt_2017_2018_extrapolated",
+      "footprint": [
+        [
+          -4014.21,
+          -1059.17
+        ],
+        [
+          -4010.91,
+          -1058.93
+        ],
+        [
+          -4010.61,
+          -1063.05
+        ],
+        [
+          -4013.91,
+          -1063.3
+        ],
+        [
+          -4014.21,
+          -1059.17
+        ]
+      ],
+      "holes": [],
+      "centroid": [
+        -4012.412641459494,
+        1061.1131909554824
+      ]
+    },
+    {
+      "id": "overture_67aadce7-e3ee-4d16-a69f-05238866a83f_0",
+      "geometry_source": "overture",
+      "source_height": null,
+      "source_levels": null,
+      "height_m": 3.3,
+      "ground_elevation_m": 153.34,
+      "height_source": "default_estimate",
+      "height_class": "estimated",
+      "confidence": 0.2,
+      "estimated": true,
+      "terrain_source": "ide_mdt_2017_2018_extrapolated",
+      "footprint": [
+        [
+          -4348.36,
+          -1068.62
+        ],
+        [
+          -4352.63,
+          -1059.79
+        ],
+        [
+          -4346.68,
+          -1056.93
+        ],
+        [
+          -4342.41,
+          -1065.77
+        ],
+        [
+          -4348.36,
+          -1068.62
+        ]
+      ],
+      "holes": [],
+      "centroid": [
+        -4347.523700719932,
+        1062.7778636440635
+      ]
+    },
+    {
+      "id": "overture_d2e695a0-6e08-4a8d-b602-3aaaff50f70b_0",
+      "geometry_source": "overture",
+      "source_height": null,
+      "source_levels": null,
+      "height_m": 3.3,
+      "ground_elevation_m": 153.34,
+      "height_source": "default_estimate",
+      "height_class": "estimated",
+      "confidence": 0.2,
+      "estimated": true,
+      "terrain_source": "ide_mdt_2017_2018_extrapolated",
+      "footprint": [
+        [
+          -4377.21,
+          -1064.67
+        ],
+        [
+          -4368.45,
+          -1058.71
+        ],
+        [
+          -4363.62,
+          -1065.75
+        ],
+        [
+          -4367.7,
+          -1068.53
+        ],
+        [
+          -4363.59,
+          -1074.54
+        ],
+        [
+          -4368.27,
+          -1077.71
+        ],
+        [
+          -4377.21,
+          -1064.67
+        ]
+      ],
+      "holes": [],
+      "centroid": [
+        -4369.6561838052,
+        1067.685676759109
+      ]
+    },
+    {
+      "id": "overture_431afa4b-7f3c-4178-b4b5-19abba3265fc_0",
+      "geometry_source": "overture",
+      "source_height": null,
+      "source_levels": null,
+      "height_m": 3.3,
+      "ground_elevation_m": 153.34,
+      "height_source": "default_estimate",
+      "height_class": "estimated",
+      "confidence": 0.2,
+      "estimated": true,
+      "terrain_source": "ide_mdt_2017_2018_extrapolated",
+      "footprint": [
+        [
+          -4355.87,
+          -1058.98
+        ],
+        [
+          -4348.09,
+          -1070.01
+        ],
+        [
+          -4353.36,
+          -1073.73
+        ],
+        [
+          -4361.14,
+          -1062.69
+        ],
+        [
+          -4355.87,
+          -1058.98
+        ]
+      ],
+      "holes": [],
+      "centroid": [
+        -4354.615517335013,
+        1066.3533222600818
+      ]
+    },
+    {
+      "id": "overture_b13cb782-0833-40c2-be96-b871368ab9cc_0",
+      "geometry_source": "overture",
+      "source_height": null,
+      "source_levels": null,
+      "height_m": 3.3,
+      "ground_elevation_m": 154.13,
+      "height_source": "default_estimate",
+      "height_class": "estimated",
+      "confidence": 0.2,
+      "estimated": true,
+      "terrain_source": "ide_mdt_2017_2018_extrapolated",
+      "footprint": [
+        [
+          -3989.54,
+          -1116.92
+        ],
+        [
+          -4039.5,
+          -1119.19
+        ],
+        [
+          -4039.91,
+          -1109.61
+        ],
+        [
+          -3989.94,
+          -1107.5
+        ],
+        [
+          -3989.54,
+          -1116.92
+        ]
+      ],
+      "holes": [],
+      "centroid": [
+        -4014.7888305943925,
+        1113.3056923635304
+      ]
+    },
+    {
+      "id": "overture_26af300c-6e9a-4b02-a819-fc8d92460902_0",
+      "geometry_source": "overture",
+      "source_height": null,
+      "source_levels": null,
+      "height_m": 3.3,
+      "ground_elevation_m": 153.95,
+      "height_source": "default_estimate",
+      "height_class": "estimated",
+      "confidence": 0.2,
+      "estimated": true,
+      "terrain_source": "ide_mdt_2017_2018_extrapolated",
+      "footprint": [
+        [
+          -3989.23,
+          -1125.69
+        ],
+        [
+          -3988.86,
+          -1134.86
+        ],
+        [
+          -4040.56,
+          -1137.0
+        ],
+        [
+          -4040.94,
+          -1127.83
+        ],
+        [
+          -3989.23,
+          -1125.69
+        ]
+      ],
+      "holes": [],
+      "centroid": [
+        -4014.896088518086,
+        1131.343466741033
+      ]
+    }
+  ]
+}

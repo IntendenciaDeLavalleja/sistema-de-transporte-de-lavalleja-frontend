@@ -1,0 +1,1 @@
+{"type":"FeatureCollection","features":[{"type":"Feature","properties":{"name":"Salida","order":1,"id":"s1"},"geometry":{"type":"Point","coordinates":[-55.2442574,-34.3562402]}},{"type":"Feature","properties":{"name":"Llegada","order":2,"id":"s2"},"geometry":{"type":"Point","coordinates":[-55.24999245,-34.3562594]}}]}

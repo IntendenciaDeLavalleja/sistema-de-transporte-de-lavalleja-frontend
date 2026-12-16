@@ -1,0 +1,26 @@
+{
+  "fingerprint": "8653176ff78f6c8f70d0e1703e719f4fee3bcbb460de6920973a8f481e9c5004",
+  "tile": {
+    "id": "2_-10",
+    "position": [
+      1000,
+      0,
+      -5000
+    ],
+    "bounds": [
+      1000,
+      -5000,
+      1500,
+      -4500
+    ],
+    "url": "models/minas/8653176ff78f/2_-10.glb",
+    "lod_url": "models/minas/8653176ff78f/2_-10.lod.glb",
+    "metadata_url": "metadata/minas/8653176ff78f/2_-10.json",
+    "buildings": 0,
+    "lod": 0,
+    "triangles": 115,
+    "bytes": 9104,
+    "draw_calls": 4
+  },
+  "buildings": []
+}

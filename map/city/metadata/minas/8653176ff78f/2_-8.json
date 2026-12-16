@@ -1,0 +1,107 @@
+{
+  "fingerprint": "8653176ff78f6c8f70d0e1703e719f4fee3bcbb460de6920973a8f481e9c5004",
+  "tile": {
+    "id": "2_-8",
+    "position": [
+      1000,
+      0,
+      -4000
+    ],
+    "bounds": [
+      1000,
+      -4000,
+      1500,
+      -3500
+    ],
+    "url": "models/minas/8653176ff78f/2_-8.glb",
+    "lod_url": "models/minas/8653176ff78f/2_-8.lod.glb",
+    "metadata_url": "metadata/minas/8653176ff78f/2_-8.json",
+    "buildings": 2,
+    "lod": 0,
+    "triangles": 6633,
+    "bytes": 186764,
+    "draw_calls": 5
+  },
+  "buildings": [
+    {
+      "id": "overture_d015f0bd-a407-40f7-a8eb-1a9815abba14_0",
+      "geometry_source": "overture",
+      "source_height": null,
+      "source_levels": null,
+      "height_m": 3.3,
+      "ground_elevation_m": 137.58,
+      "height_source": "default_estimate",
+      "height_class": "estimated",
+      "confidence": 0.2,
+      "estimated": true,
+      "terrain_source": "mds_lower_envelope_estimate_extrapolated",
+      "footprint": [
+        [
+          1139.53,
+          -3826.31
+        ],
+        [
+          1142.83,
+          -3826.73
+        ],
+        [
+          1142.4,
+          -3830.09
+        ],
+        [
+          1139.11,
+          -3829.67
+        ],
+        [
+          1139.53,
+          -3826.31
+        ]
+      ],
+      "holes": [],
+      "centroid": [
+        1140.9657965328079,
+        3828.199875107035
+      ]
+    },
+    {
+      "id": "overture_226fcb08-5e81-420b-9a00-514c3230a799_0",
+      "geometry_source": "overture",
+      "source_height": null,
+      "source_levels": null,
+      "height_m": 3.3,
+      "ground_elevation_m": 134.74,
+      "height_source": "default_estimate",
+      "height_class": "estimated",
+      "confidence": 0.2,
+      "estimated": true,
+      "terrain_source": "mds_lower_envelope_estimate_extrapolated",
+      "footprint": [
+        [
+          1316.74,
+          -3751.08
+        ],
+        [
+          1315.74,
+          -3755.24
+        ],
+        [
+          1309.09,
+          -3753.65
+        ],
+        [
+          1310.1,
+          -3749.5
+        ],
+        [
+          1316.74,
+          -3751.08
+        ]
+      ],
+      "holes": [],
+      "centroid": [
+        1312.917020955938,
+        3752.36671198532
+      ]
+    }
+  ]
+}
