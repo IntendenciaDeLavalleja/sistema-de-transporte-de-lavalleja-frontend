@@ -6,6 +6,8 @@ const screenshots = path.resolve('reports', 'screenshots')
 fs.mkdirSync(screenshots, { recursive: true })
 
 test('maqueta real: carga, cámaras, capas y tamaños de pantalla', async ({ page }) => {
+ // La navegación completa incluye ocho capturas y la carga del modelo general en WebGL.
+ test.setTimeout(300000)
  const errors: string[] = []
  page.on('pageerror', error => errors.push(error.message))
  page.on('console', message => { if (message.type() === 'error') errors.push(message.location().url + ' ' + message.text()) })
